@@ -1121,12 +1121,11 @@ include 'header.php';?>
                             </div>
 
                             <span> 
-                                <!-- <strong>Permanent</strong>
-                                &amp; long-lasting solution -->
+                               
 
                                 
                                 
-                                &amp; Long-lasting solution
+                                 Long-lasting solution
                             </span>
 
                         </li>
