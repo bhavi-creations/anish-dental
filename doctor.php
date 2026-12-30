@@ -428,7 +428,7 @@ include 'header.php';
 
                                         <li>
                                             <i class="fa-regular fa-circle-check"></i>
-                                            <span>Painless Root Canal Treatments</span>
+                                            <span>Root Canal Treatment</span>
                                         </li>
 
                                         <li>

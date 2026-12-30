@@ -1120,9 +1120,13 @@ include 'header.php';?>
                                 <i class="fa-solid fa-check"></i>
                             </div>
 
-                            <span>
-                                <strong>Permanent</strong>
-                                &amp; long-lasting solution
+                            <span> 
+                                <!-- <strong>Permanent</strong>
+                                &amp; long-lasting solution -->
+
+                                
+                                
+                                &amp; Long-lasting solution
                             </span>
 
                         </li>
