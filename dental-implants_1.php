@@ -46,7 +46,7 @@
                         BOOK APPOINTMENT
                     </a>
 
-                    <a href="tel:+918123456789" class="rootcanal_first_section_btn_secondary">
+                    <a href="tel:+917396256474" class="rootcanal_first_section_btn_secondary">
                         <i class="fa-solid fa-phone"></i>
                         CALL US NOW
                     </a>

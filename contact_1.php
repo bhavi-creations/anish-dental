@@ -151,7 +151,7 @@
                     <!-- CLINIC IMAGE -->
                     <img
                         src="./assets/img/g5.png"
-                        alt="Anish Dental Multispeciality Dental Hospital"
+                        alt="Anish Dental"
                         class="contactus_first_section_main_img"
                     >
 
@@ -166,7 +166,7 @@
 
                         <img
                             src="./assets/img/Anish Logo 1224 X 260@3x.png"
-                            alt="Anish Dental Multispeciality Dental Hospital"
+                            alt="Anish Dental"
                             class="contactus_first_section_brand_logo_img"
                         >
 
@@ -446,7 +446,7 @@
                     </div> -->
 
                     <p class="reach-description">
-                        Conveniently located in the heart of Kothapet, Guntur with ample parking and a comfortable environment.
+                        We are on RTC Complex Road at Kokila Junction, on the 1st floor above Vantillu, beside Carewell Hospital.
                     </p>
 
                     <!-- Bottom 3 Features Grid -->
@@ -516,7 +516,7 @@
                         <div class="phone-contact-box">
                             <i class="bi bi-telephone"></i>
                             <div>
-                                <a href="tel:+918123456789" class="phone-number">+91 73962 56474</a>
+                                <a href="tel:+917396256474" class="phone-number">+91 73962 56474</a>
                                 <span class="phone-label">Call Us Anytime</span>
                             </div>
                         </div>

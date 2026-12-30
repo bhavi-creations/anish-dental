@@ -1,6 +1,7 @@
 <?php
 // 1. Database Connection & Dynamic Blog Query
 include './db.connection/db_connection.php';
+require_once __DIR__ . '/includes/blog_metadata.php';
 
 $sql = "SELECT id, title, main_content, main_image, service, created_at
         FROM blogs 
@@ -30,9 +31,12 @@ if ($pop_stmt === false) {
 
 $pop_stmt->execute();
 $pop_result = $pop_stmt->get_result();
-?>
 
-<?php include 'header.php'; ?>
+$page_title = "Dental Care Articles | Anish Dental, Kakinada";
+$page_description = "Simple articles in English and Telugu about root canal treatment, aligners, teeth cleaning, missing teeth and everyday dental care.";
+$page_url = "https://anishdental.in/blog.php";
+include 'header.php';
+?>
 
 <section class="blog-first-section">
     <!-- Background Image Overlay with Soft Gradient -->
@@ -97,11 +101,7 @@ $pop_result = $pop_stmt->get_result();
                                 ? "admin/uploads/photos/" . htmlspecialchars($row['main_image'])
                                 : "default_image.png";
 
-                            // Blog URL uses a generated slug based on title + ID.
-                            // This avoids requiring a `slug` column in the blogs table.
-                            $slug_base = strtolower(trim(preg_replace('/[^A-Za-z0-9]+/', '-', strip_tags($row['title'])), '-'));
-                            $generated_slug = ($slug_base !== '' ? $slug_base . '-' : '') . $row['id'];
-                            $final_url = "fullblog.php?slug=" . rawurlencode($generated_slug);
+                            $final_url = "fullblog.php?slug=" . rawurlencode(blogSlug($row));
 
                             // Date format
                             $formatted_date = date("M d, Y", strtotime($row['created_at']));
@@ -186,10 +186,7 @@ $pop_result = $pop_stmt->get_result();
                     if ($pop_result->num_rows > 0) {
                         while ($pop_row = $pop_result->fetch_assoc()) {
                             $pop_img = !empty($pop_row['main_image']) ? "admin/uploads/photos/" . htmlspecialchars($pop_row['main_image']) : "default_image.png";
-                            // Generate the same slug format used by the main blog cards.
-                            $pop_slug_base = strtolower(trim(preg_replace('/[^A-Za-z0-9]+/', '-', strip_tags($pop_row['title'])), '-'));
-                            $pop_generated_slug = ($pop_slug_base !== '' ? $pop_slug_base . '-' : '') . $pop_row['id'];
-                            $pop_link = "fullblog.php?slug=" . rawurlencode($pop_generated_slug);
+                            $pop_link = "fullblog.php?slug=" . rawurlencode(blogSlug($pop_row));
                             $pop_date = date("M d, Y", strtotime($pop_row['created_at']));
 
                             echo "
@@ -256,7 +253,7 @@ $pop_result = $pop_stmt->get_result();
                     <div class="d-flex align-items-center justify-content-lg-end gap-3">
                         <i class="bi bi-telephone-outbound phone-icon"></i>
                         <div class="text-start">
-                            <div class="phone-number">+91 81234 56789</div>
+                            <a href="tel:+917396256474" class="phone-number">+91 73962 56474</a>
                             <div class="phone-label">Call Us Anytime</div>
                         </div>
                     </div>

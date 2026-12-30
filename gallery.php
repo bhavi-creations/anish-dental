@@ -1,4 +1,9 @@
-<?php include 'header.php'; ?>
+<?php
+$page_title = "Clinic Photos | Anish Dental, Kakinada";
+$page_description = "See the reception, treatment rooms and equipment at Anish Dental, Kakinada, along with photos from our dental camps.";
+$page_url = "https://anishdental.in/gallery.php";
+include 'header.php';
+?>
 
 
 <section class="gallery-first-section">

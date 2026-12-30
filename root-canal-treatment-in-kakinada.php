@@ -1,4 +1,10 @@
-<?php include 'header.php'; ?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Root Canal Treatment in Kakinada | Anish Dental";
+$page_description = "Root canal treatment in Kakinada by an MDS endodontist. Know when it is needed, how many visits it takes and how to care for the tooth afterwards.";
+$page_url = "https://anishdental.in/root-canal-treatment-in-kakinada.php";
+include 'header.php';
+?>
 
 <!-- Dental Implants HERO FIRST SECTION -->
 <!-- ==========================================================
@@ -19,24 +25,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            Root Canal Treatment
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -49,7 +37,7 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                        Root Canal Treatment
+                        Root Canal Treatment in Kakinada
                     </h1>
 
 
@@ -90,7 +78,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                             class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -198,7 +186,7 @@
                         <!-- Main Dental Implant Image -->
                         <img
                             src="./assets/img/Root-canal-bg.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Root Canal Treatment"
                             class="rootcanal_first_section_img">
 
 
@@ -251,13 +239,12 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                Endodontist Care
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                Root canal treatment by<br> an MDS endodontist
                             </p>
 
 
@@ -289,6 +276,8 @@
 
 </section>
 
+<?php renderTreatmentPath("Root Canal Treatment", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -303,7 +292,7 @@
         <div class="rootcanal_second_section_header">
 
             <div class="rootcanal_second_section_small_title">
-                WHY   ROOT CANAL  IMPLANTS?
+                WHY ROOT CANAL TREATMENT?
             </div>
 
             <div class="rootcanal_second_section_header_divider">
@@ -313,13 +302,11 @@
             </div>
 
             <h2 class="rootcanal_second_section_main_title">
-                Strong Roots for a
-                <span>Confident Smile</span>
+                Save the Tooth, <span>Settle the Pain</span>
             </h2>
 
             <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced dental implants for a healthier,
-                natural and lasting smile.
+                A root canal lets you keep a tooth that would otherwise have to be removed.
             </p>
 
         </div>
@@ -448,7 +435,7 @@
                     <div class="rootcanal_second_section_content">
 
                         <h3 class="rootcanal_second_section_title">
-                            Safe & Painless
+                            Comfortable Treatment
                         </h3>
 
                         <div class="rootcanal_second_section_item_divider">
@@ -571,6 +558,8 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">Root canal treatment removes the infected or damaged soft tissue inside a tooth. The dentist cleans the space, fills it and closes the tooth with a filling or crown. It is done to stop the infection and keep your own tooth. It often takes one or two visits, and sometimes more.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     When the inner pulp of your tooth becomes infected due to deep decay, cracks, or injury, it can cause severe pain and sensitivity. Root Canal Treatment removes the infected pulp, cleans and seals the tooth, and prevents further infection—all while saving your natural tooth.
@@ -610,7 +599,7 @@
 
                         <img
                             src="./assets/img/icons/root-canal.png"
-                            alt="Dental Implant"
+                            alt="Root Canal Treatment"
                             class="rootcanal_third_section_implant_img">
 
                     </div>
@@ -976,6 +965,13 @@
 
 
 
+<section class="container py-4 treatment-info">
+    <h2>When should you get a painful tooth checked?</h2>
+    <p>Pain that wakes you at night, or a tooth that keeps hurting after cold water, should be checked soon. A small swelling on the gum is another warning sign. Sometimes the pain stops by itself, but the infection can still be there.</p>
+    <p>Not every painful tooth needs a root canal. A small cavity may only need a filling. The dentist examines the tooth and takes an X-ray before deciding.</p>
+    <p>At Anish Dental, root canal treatment is planned by Dr. Anish Kumar Lagisetti, MDS in Conservative Dentistry and Endodontics. If a tooth had a root canal earlier and hurts again, bring your old X-ray or records if you have them.</p>
+</section>
+
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
      DENTAL IMPLANTS - FIFTH SECTION
@@ -1039,7 +1035,7 @@
 
                             <img
                                 src=".\assets\img\root-canal-before.png"
-                                alt="Before Dental Implants Treatment">
+                                alt="Before Root Canal Treatment">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 BEFORE
@@ -1061,7 +1057,7 @@
 
                             <img
                                 src=".\assets\img\root-canal-after.png"
-                                alt="After Dental Implants Treatment">
+                                alt="After Root Canal Treatment">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 AFTER
@@ -1082,7 +1078,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1258,127 +1254,24 @@
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                     Is root canal treatment painful?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                 <strong>No,</strong> local anesthesia helps minimize discomfort.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                     How long does the procedure take?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                               <strong>Usually,</strong> it takes one or two appointments.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long will the treated tooth last?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                             <strong>Yes,</strong> it can last many years with proper care.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                   Do I need a crown after RCT?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                              <strong>Usually,</strong> a crown helps protect the treated tooth.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "Is root canal treatment painful?" =>
+                                "The tooth is numbed first, so most people feel little during treatment. It can be tender for a few days, mainly while chewing. Call us if the pain gets worse or swelling appears.",
+                            "How long does the procedure take?" =>
+                                "Many teeth need one or two visits. A back tooth, a serious infection or a repeat root canal may need more.",
+                            "How long will the treated tooth last?" =>
+                                "It can last for many years. Much depends on how much tooth is left, the final filling or crown, and daily cleaning.",
+                            "Do I need a crown after RCT?" =>
+                                "Back teeth often need one because they take more chewing force. A front tooth with little damage may only need a filling.",
+                            "How much does root canal treatment cost in Kakinada?" =>
+                                "The cost depends on which tooth it is, how many canals it has, whether it was treated before and whether you need a crown. Ask for one estimate that includes the crown. We can give you an estimate after a check-up.",
+                            "Can a root canal be completed in one sitting?" =>
+                                "Sometimes, yes. A tooth with a simple shape and little infection may be finished in one visit. A repeat treatment or a large infection usually needs more.",
+                            "Is it better to remove the tooth or have a root canal?" =>
+                                "If the tooth can be repaired, saving it is often the first choice because you keep your own tooth. If it is badly broken or has little support left, removal may be better.",
+                            "What happens if I delay a root canal?" =>
+                                "The infection can spread and form an abscess, and you may lose the tooth. Get medical help straight away if your face or neck is swollen and you have trouble breathing or swallowing.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1395,6 +1288,11 @@
 
 
 
+
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://www.nhs.uk/tests-and-treatments/root-canal-treatment/" target="_blank" rel="noopener">NHS - Root canal treatment</a>.</p>
+    <p>Read more: <a href="https://anishdental.in/fullblog.php?slug=root-canal-treatment-in-kakinada-signs-procedure-benefits-recovery-7">our article on this topic</a>.</p>
+</div>
 
 <!-- Dental Implants SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">

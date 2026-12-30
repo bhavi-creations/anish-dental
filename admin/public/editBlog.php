@@ -14,7 +14,7 @@ if ($blog_id <= 0) {
 // FETCH BLOG DATA
 $stmt = $conn->prepare("
     SELECT 
-        title, slug, main_content, full_content,
+        title, slug, meta_description, main_content, full_content,
         service,
         telugu_title, telugu_main_content, telugu_full_content,
         hashtags, keypoints,
@@ -29,6 +29,7 @@ $stmt->execute();
 $stmt->bind_result(
     $title,
     $slug,
+    $meta_description,
     $main_content,
     $full_content,
     $service,
@@ -97,6 +98,11 @@ if ($service_result && $service_result->num_rows > 0) {
                                 <div class="mb-3">
                                     <label>Title (English)</label>
                                     <input type="text" name="title" class="form-control" value="<?= htmlspecialchars($title) ?>" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="meta_description">Meta description</label>
+                                    <textarea class="form-control" name="meta_description" id="meta_description" rows="3" maxlength="320"><?= htmlspecialchars($meta_description ?? '') ?></textarea>
                                 </div>
 
                                 <div class="mb-3">

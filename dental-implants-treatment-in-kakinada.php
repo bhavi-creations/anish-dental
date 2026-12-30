@@ -1,4 +1,9 @@
-<?php include 'header.php';?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Dental Implants in Kakinada | Anish Dental";
+$page_description = "Thinking about replacing a missing tooth? Read how dental implants work, who can have them, how long healing takes and what care they need.";
+$page_url = "https://anishdental.in/dental-implants-treatment-in-kakinada.php";
+include 'header.php';?>
 
 <!-- Dental Implants HERO FIRST SECTION -->
 <!-- ==========================================================
@@ -19,24 +24,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            Dental Implants
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -49,13 +36,13 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                        Dental Implants
+                        Dental Implants in Kakinada
                     </h1>
 
 
                     <!-- Gold Subtitle -->
                     <h2 class="rootcanal_first_section_subtitle">
-                        A Permanent Solution for Missing Teeth
+                        A Fixed Replacement for Missing Teeth
                     </h2>
 
 
@@ -73,8 +60,7 @@
                     <p class="rootcanal_first_section_desc">
 
                         Dental Implants look, feel and function like natural teeth.
-                        They are most advanced and long-lasting solution to replace
-                        missing teeth and restore your smile.
+                        They are a long-lasting way to replace missing teeth and restore your bite.
 
                     </p>
 
@@ -92,7 +78,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                            class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -292,6 +278,8 @@
 
 </section>
 
+<?php renderTreatmentPath("Dental Implants", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -321,8 +309,7 @@
             </h2>
 
             <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced dental implants for a healthier,
-                natural and lasting smile.
+                An implant replaces the root as well as the tooth, so it does not depend on the teeth beside it.
             </p>
 
         </div>
@@ -578,13 +565,15 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">A dental implant is a small post placed in the jawbone to replace the root of a missing tooth. After the bone heals around it, a crown is fixed on top. The full process often takes a few months. You need healthy gums and enough bone.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     A dental implant is a titanium post that is surgically
                     placed into the jawbone and acts as a replacement root
                     for the missing tooth. It provides a strong foundation for
                     a crown, bridge, or denture, giving you a natural-looking
-                    smile that lasts a lifetime.
+                    smile that can last for many years.
 
                 </p>
 
@@ -966,6 +955,12 @@
 
 
 
+<section class="container py-4 treatment-info">
+    <h2>Implant, bridge or denture?</h2>
+    <p>An implant stands on its own and does not need the neighbouring teeth to be cut. It takes longer and involves minor surgery. A bridge is quicker, but the teeth on both sides usually have to be shaped. A denture can replace many teeth and is easy to remove.</p>
+    <p>The right choice depends on your bone, gums, health and budget. Before deciding, ask how many visits are needed, what the full cost includes and what happens if the implant does not join well with the bone.</p>
+</section>
+
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
      DENTAL IMPLANTS - FIFTH SECTION
@@ -1064,7 +1059,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1239,134 +1234,24 @@
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Are dental implants painful?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                No, local anesthesia minimizes discomfort.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long do dental implants last?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                With proper oral hygiene and regular dental care,
-                                implants can last for many years.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Who is a good candidate for implants?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Patients with healthy gums and adequate jawbone
-                                are generally suitable candidates.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How much time does it take?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                The complete implant process may take several months,
-                                depending on healing and treatment requirements.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "Are dental implants painful?" =>
+                                "The area is numbed before the implant is placed. Expect some soreness and swelling for a few days afterwards.",
+                            "How long do dental implants last?" =>
+                                "Implants can last for many years. Smoking, gum disease and poor cleaning can shorten that time.",
+                            "Who is a good candidate for implants?" =>
+                                "Healthy gums and enough jawbone are important. Tell the dentist about diabetes, smoking and any medicines you take, because these can affect healing.",
+                            "How much time does it take?" =>
+                                "It usually takes a few months from start to finish, because the bone has to heal around the implant before the final crown is fixed.",
+                            "How much does a dental implant cost in Kakinada?" =>
+                                "It depends on the implant system, the type of crown, the number of teeth and whether bone has to be added. Ask for the brand name and the full cost in writing. We can give you an estimate after a check-up.",
+                            "Is a dental implant better than a bridge?" =>
+                                "Implants usually last longer and do not need the neighbouring teeth to be cut. A bridge takes less time and avoids implant surgery. Your bone, health and budget decide which one suits you.",
+                            "Can an implant be placed on the same day a tooth is removed?" =>
+                                "It is possible in some cases, if the bone is strong and there is no serious infection. In other cases the area has to heal first.",
+                            "Can I have an MRI scan if I have a dental implant?" =>
+                                "Tell the doctor and the scan centre about the implant before any MRI or X-ray. An implant can affect the image, so they need to know.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1384,6 +1269,10 @@
 
 
 
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know" target="_blank" rel="noopener">US FDA - Dental implants: what you should know</a>; <a href="https://my.clevelandclinic.org/health/treatments/10903-dental-implants" target="_blank" rel="noopener">Cleveland Clinic - Dental implants</a>.</p>
+</div>
+
 <!-- Dental Implants SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">
     <div class="container">
@@ -1400,7 +1289,7 @@
                     </div>
                     <div class="rootcanal_sixth_section_text_box">
                         <h3 class="rootcanal_sixth_section_title">
-                            Don't let tooth pain affect your life.<br class="d-none d-md-inline"> Get relief with expert care today!
+                            Missing a tooth?<br class="d-none d-md-inline"> Ask us which replacement option suits you.
                         </h3>
                         <p class="rootcanal_sixth_section_sub">
                             Book your consultation now and smile with confidence.

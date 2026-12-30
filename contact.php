@@ -1,5 +1,8 @@
 <?php
 require_once __DIR__ . '/includes/form_security.php';
+$page_title = "Contact Anish Dental, Kakinada | Address and Phone";
+$page_description = "Find Anish Dental on the 1st floor above Vantillu, beside Carewell Hospital, RTC Complex Road, Kakinada. Call or WhatsApp 73962 56474.";
+$page_url = "https://anishdental.in/contact.php";
 include 'header.php';
 ?>
 
@@ -155,7 +158,7 @@ include 'header.php';
                     <!-- CLINIC IMAGE -->
                     <img
                         src="./assets/img/g5.png"
-                        alt="Anish Dental Multispeciality Dental Hospital"
+                        alt="Anish Dental"
                         class="contactus_first_section_main_img">
 
                     <!-- GREEN IMAGE OVERLAY -->
@@ -170,7 +173,7 @@ include 'header.php';
                         <!-- Original Logo Source -->
                         <img
                             src="./assets/img/Anish Logo 1224 X 260@3x.png"
-                            alt="Anish Dental Multispeciality Dental Hospital"
+                            alt="Anish Dental"
                             id="contactusLogoSource"
                             class="contactus_first_section_brand_logo_source">
 
@@ -178,7 +181,7 @@ include 'header.php';
                         <canvas
                             id="contactusLogoCanvas"
                             class="contactus_first_section_brand_logo_img"
-                            aria-label="Anish Dental Multispeciality Dental Hospital">
+                            aria-label="Anish Dental">
                         </canvas>
 
                     </div>
@@ -730,9 +733,7 @@ include 'header.php';
 
                         <p class="reach-description">
 
-                            Conveniently located in the heart of Kothapet,
-                            Guntur with ample parking and a comfortable
-                            environment.
+                            We are on RTC Complex Road at Kokila Junction, on the 1st floor above Vantillu, beside Carewell Hospital.
 
                         </p>
 
@@ -962,7 +963,7 @@ include 'header.php';
                         <div class="phone-contact-box">
                             <i class="bi bi-telephone"></i>
                             <div>
-                                <a href="tel:+918123456789" class="phone-number">+91 73962 56474</a>
+                                <a href="tel:+917396256474" class="phone-number">+91 73962 56474</a>
                                 <span class="phone-label">Call Us Anytime</span>
                             </div>
                         </div>

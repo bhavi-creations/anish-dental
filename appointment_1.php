@@ -157,7 +157,7 @@
                      <div class="emergency-card">
                          <h5>Have an emergency?</h5>
                          <h4>We're here for you!</h4>
-                         <a href="tel:+918123456789" class="btn-emergency-call">
+                         <a href="tel:+917396256474" class="btn-emergency-call">
                              <i class="bi bi-telephone"></i> CALL NOW
                          </a>
                      </div>
@@ -415,7 +415,7 @@
                              <i class="fa-solid fa-phone-volume"></i>
                          </div>
                          <div>
-                             <a href="tel:+918123456789" class="index_fifth_section_cta_phone_num">+91 81234 56789</a>
+                             <a href="tel:+917396256474" class="index_fifth_section_cta_phone_num">+91 73962 56474</a>
                              <div class="index_fifth_section_cta_phone_sub">Call Us Anytime</div>
                          </div>
                      </div>

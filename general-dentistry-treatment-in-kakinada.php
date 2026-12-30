@@ -1,4 +1,10 @@
-<?php include 'header.php'; ?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Dental Check-Up, Cleaning and Fillings in Kakinada";
+$page_description = "Regular dental check-ups, cleaning and tooth fillings at Anish Dental, Kakinada. Find small problems early and keep your own teeth healthy.";
+$page_url = "https://anishdental.in/general-dentistry-treatment-in-kakinada.php";
+include 'header.php';
+?>
 
 <!-- Dental Implants HERO FIRST SECTION -->
 <!-- ==========================================================
@@ -19,24 +25,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            General Dentistry
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -49,7 +37,7 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                        General Dentistry Treatment
+                        General Dentistry in Kakinada
                     </h1>
 
 
@@ -90,7 +78,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                             class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -198,7 +186,7 @@
                         <!-- Main Dental Implant Image -->
                         <img
                             src=".\assets\img\General-dentistry.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="General Dentistry"
                             class="rootcanal_first_section_img">
 
 
@@ -251,13 +239,12 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                Regular Check-Ups
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                Small problems found early<br> are easier to treat
                             </p>
 
 
@@ -289,6 +276,8 @@
 
 </section>
 
+<?php renderTreatmentPath("General Dentistry", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -296,34 +285,6 @@
 <section class="rootcanal_second_section_wrapper">
 
     <div class="container">
-
-        <!-- ==================================================
-             SECTION HEADER
-        =================================================== -->
-        <!-- <div class="rootcanal_second_section_header">
-
-            <div class="rootcanal_second_section_small_title">
-                WHY DENTAL IMPLANTS?
-            </div>
-
-            <div class="rootcanal_second_section_header_divider">
-                <span></span>
-                <i></i>
-                <span></span>
-            </div>
-
-            <h2 class="rootcanal_second_section_main_title">
-                Strong Roots for a
-                <span>Confident Smile</span>
-            </h2>
-
-            <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced dental implants for a healthier,
-                natural and lasting smile.
-            </p>
-
-        </div> -->
-
 
         <!-- ==================================================
              FIVE BENEFIT CARDS
@@ -575,6 +536,8 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">General dentistry covers check-ups, teeth cleaning, fillings and advice on daily care. Cleaning removes hard tartar that a toothbrush cannot. A check-up can find a cavity or gum problem before it starts to hurt, when treatment is usually simpler.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     General Dentistry focuses on maintaining your overall oral health through preventive, diagnostic, restorative, and routine dental care. It includes regular dental examinations, professional cleaning, fillings, gum care, and treatment of common dental problems. With timely care and regular check-ups, dental issues can be detected early and your natural teeth can be protected for years to come.
@@ -614,7 +577,7 @@
 
                         <img
                             src="./assets/img/icons/general-dentistry-step-2.png"
-                            alt="Dental Implant"
+                            alt="General Dentistry"
                             class="rootcanal_third_section_implant_img">
 
                     </div>
@@ -940,7 +903,7 @@
                     <div class="rootcanal_fourth_section_circle_wrap">
 
                         <span class="rootcanal_fourth_section_badge">
-                            5
+                            6
                         </span>
 
                         <div class="rootcanal_fourth_section_icon">
@@ -981,6 +944,12 @@
 
 
 
+
+<section class="container py-4 treatment-info">
+    <h2>What happens at a check-up</h2>
+    <p>The dentist looks at your teeth, gums, tongue and old fillings, and asks about pain or sensitivity. An X-ray is taken only if something needs a closer look. After that you are told what needs treatment now and what can wait.</p>
+    <p>Bring a list of your medicines if you take any. If you are worried about cost, ask for the estimate before treatment starts.</p>
+</section>
 
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
@@ -1045,7 +1014,7 @@
 
                             <img
                                 src="./assets/img/Before-General-dentistry.png"
-                                alt="Before Dental Implants Treatment">
+                                alt="Before General Dentistry">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 BEFORE
@@ -1066,8 +1035,8 @@
                         <div class="rootcanal_fifth_section_ba_box">
 
                             <img
-                                src="./assets/img/after-General-dentistry.png"
-                                alt="After Dental Implants Treatment">
+                                src="./assets/img/After-General-dentistry.png"
+                                alt="After General Dentistry">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 AFTER
@@ -1088,7 +1057,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1261,131 +1230,24 @@
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                   What does General Dentistry include?
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                It includes routine checkups, cleanings, fillings, and preventive care.It includes routine checkups, cleanings, fillings, and preventive care.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                   How often should I visit a dentist?
-
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                               Usually, every six months is recommended.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                  Is professional dental cleaning necessary?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                               Yes, it helps remove plaque and tartar.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                   Can General Dentistry prevent dental problems?
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Yes, regular care helps prevent common dental problems.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "What does General Dentistry include?" =>
+                                "Check-ups, X-rays when needed, cleaning, fillings and advice on brushing. If you need other treatment, it is explained to you first.",
+                            "How often should I visit a dentist?" =>
+                                "It depends on your teeth and gums. Many people come every six months. If you have gum disease, diabetes or frequent cavities, you may need to come more often. The dentist will suggest the gap that suits you.",
+                            "Is professional dental cleaning necessary?" =>
+                                "Hard tartar cannot be brushed off at home. Cleaning removes it and helps prevent bleeding gums.",
+                            "Can General Dentistry prevent dental problems?" =>
+                                "It cannot prevent every problem, but it can find a small cavity or early gum disease before it needs bigger treatment.",
+                            "How much does teeth cleaning cost in Kakinada?" =>
+                                "It depends on how much tartar you have and whether you need normal or deep cleaning. A tooth filling is charged separately. The dentist can tell you the cost before starting.",
+                            "Does teeth cleaning damage the enamel?" =>
+                                "No, not when it is done correctly. Teeth can feel rough, sensitive or have small gaps afterwards because the tartar that covered them is gone.",
+                            "Is teeth cleaning painful?" =>
+                                "Most people feel only pressure and a cold spray. If your gums are swollen or your teeth are sensitive, it can be uncomfortable, so tell the dentist.",
+                            "Does cleaning make teeth loose?" =>
+                                "No. Heavy tartar and gum disease loosen teeth over time. When the tartar is removed, a tooth that was already loose may feel more noticeable.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1403,6 +1265,11 @@
 
 
 
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-check-ups/" target="_blank" rel="noopener">NHS - Dental check-ups</a>; <a href="https://www.nidcr.nih.gov/health-info/gum-disease" target="_blank" rel="noopener">US NIDCR - Gum disease</a>.</p>
+    <p>Read more: <a href="https://anishdental.in/fullblog.php?slug=professional-dental-cleaning-why-regular-scaling-matters-for-your-oral-health-5">our article on this topic</a>.</p>
+</div>
+
 <!-- Dental Implants SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">
     <div class="container">
@@ -1419,7 +1286,7 @@
                     </div>
                     <div class="rootcanal_sixth_section_text_box">
                         <h3 class="rootcanal_sixth_section_title">
-                            Don't let tooth pain affect your life.<br class="d-none d-md-inline"> Get relief with expert care today!
+                            Has it been a while since your last check-up?<br class="d-none d-md-inline"> Book a visit for you and your family.
                         </h3>
                         <p class="rootcanal_sixth_section_sub">
                             Book your consultation now and smile with confidence.

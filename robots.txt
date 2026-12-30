@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /admin/uploads/
+Disallow: /admin/
+
+Sitemap: https://anishdental.in/sitemap.xml

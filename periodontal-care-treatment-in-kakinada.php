@@ -1,4 +1,9 @@
-<?php include 'header.php';?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Gum Treatment in Kakinada | Anish Dental";
+$page_description = "Bleeding or swollen gums? Learn the signs of gum disease, how it is treated, what to expect after cleaning and how to stop it coming back.";
+$page_url = "https://anishdental.in/periodontal-care-treatment-in-kakinada.php";
+include 'header.php';?>
 
 <!-- Periodontal Care HERO FIRST SECTION -->
 <section class="rootcanal_first_section_wrapper">
@@ -15,25 +20,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            Periodontal Care
-
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -46,8 +32,7 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                       Periodontal Care
-Treatment
+                       Gum Treatment in Kakinada
                     </h1>
 
 
@@ -88,7 +73,7 @@ Treatment
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                             class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -196,7 +181,7 @@ Treatment
                         <!-- Main Dental Implant Image -->
                         <img
                             src="./assets/img/Periodontal-care-bg.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Gum Treatment"
                             class="rootcanal_first_section_img">
 
 
@@ -249,13 +234,12 @@ Treatment
 
 
                             <h5>
-                                Precision Implant Care
+                                Healthy Gums First
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                Cleaning and gum care<br> planned for you
                             </p>
 
 
@@ -287,6 +271,8 @@ Treatment
 
 </section>
 
+<?php renderTreatmentPath("Gum Treatment", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -301,7 +287,7 @@ Treatment
         <div class="rootcanal_second_section_header">
 
             <div class="rootcanal_second_section_small_title">
-                WHY PERIODONTAL CARE?
+                WHY GUM TREATMENT?
             </div>
 
             <div class="rootcanal_second_section_header_divider">
@@ -311,13 +297,11 @@ Treatment
             </div>
 
             <h2 class="rootcanal_second_section_main_title">
-                Strong Roots for a
-                <span>Confident Smile</span>
+                Strong Teeth <span>Need Healthy Gums</span>
             </h2>
 
             <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced dental implants for a healthier,
-                natural and lasting smile.
+                Gum disease often starts without pain, so bleeding while brushing is worth checking.
             </p>
 
         </div>
@@ -347,7 +331,7 @@ Treatment
                     <div class="rootcanal_second_section_content">
 
                         <h3 class="rootcanal_second_section_title">
-                            Natural Look
+                            Less Bleeding
                         </h3>
 
                         <div class="rootcanal_second_section_item_divider">
@@ -357,8 +341,7 @@ Treatment
                         </div>
 
                         <p class="rootcanal_second_section_desc">
-                            Looks &amp; feels like<br>
-                            your natural teeth.
+                            Healthy gums do not usually bleed when you brush.
                         </p>
 
                     </div>
@@ -382,7 +365,7 @@ Treatment
                     <div class="rootcanal_second_section_content">
 
                         <h3 class="rootcanal_second_section_title">
-                            Strong &amp; Durable
+                            Firmer Support
                         </h3>
 
                         <div class="rootcanal_second_section_item_divider">
@@ -392,8 +375,7 @@ Treatment
                         </div>
 
                         <p class="rootcanal_second_section_desc">
-                            Built to last for<br>
-                            many years.
+                            Gums and bone hold your teeth in place.
                         </p>
 
                     </div>
@@ -414,7 +396,7 @@ Treatment
                     <div class="rootcanal_second_section_content">
 
                         <h3 class="rootcanal_second_section_title">
-                            Safe &amp; Biocompatible
+                            Fresher Breath
                         </h3>
 
                         <div class="rootcanal_second_section_item_divider">
@@ -424,8 +406,7 @@ Treatment
                         </div>
 
                         <p class="rootcanal_second_section_desc">
-                            Made from high-quality,<br>
-                            biocompatible materials.
+                            Cleaning removes deposits that can cause bad smell.
                         </p>
 
                     </div>
@@ -449,7 +430,7 @@ Treatment
                     <div class="rootcanal_second_section_content">
 
                         <h3 class="rootcanal_second_section_title">
-                            Improved Confidence
+                            Easier Cleaning
                         </h3>
 
                         <div class="rootcanal_second_section_item_divider">
@@ -459,8 +440,7 @@ Treatment
                         </div>
 
                         <p class="rootcanal_second_section_desc">
-                            Eat, speak &amp; smile<br>
-                            with confidence.
+                            A smooth tooth surface is easier to keep clean at home.
                         </p>
 
                     </div>
@@ -486,7 +466,7 @@ Treatment
                     <div class="rootcanal_second_section_content">
 
                         <h3 class="rootcanal_second_section_title">
-                            Prevent Bone Loss
+                            Protects the Bone
                         </h3>
 
                         <div class="rootcanal_second_section_item_divider">
@@ -496,8 +476,7 @@ Treatment
                         </div>
 
                         <p class="rootcanal_second_section_desc">
-                            Stimulates bone growth<br>
-                            &amp; maintains jaw health.
+                            Early treatment can slow down bone loss around the teeth.
                         </p>
 
                     </div>
@@ -573,6 +552,8 @@ Treatment
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">Gum treatment removes the plaque and hard tartar that cause gum disease. Early gum disease can usually be reversed with cleaning and good brushing. When the bone is affected, deep cleaning and regular follow-up help to control it.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     Periodontal disease affects the gums and the tissues that support your teeth. It can develop when plaque and bacteria build up along the gumline, causing inflammation, bleeding, and, when left untreated, damage to the supporting structures of the teeth. Periodontal Care Treatment helps control infection, improve gum health, and protect your natural teeth.
@@ -612,7 +593,7 @@ Treatment
 
                         <img
                             src="./assets/img/periodontal-care.png"
-                            alt="Dental Implant"
+                            alt="Gum Treatment"
                             class="rootcanal_third_section_implant_img"
                         >
 
@@ -976,6 +957,12 @@ Treatment
 
 
 
+<section class="container py-4 treatment-info">
+    <h2>Signs of gum disease that people often ignore</h2>
+    <p>Blood on the toothbrush is the most common one. Others are gums that look red or puffy, bad breath that does not go away, teeth that look longer than before, and food getting stuck in new places.</p>
+    <p>Early gum disease can often be reversed with cleaning and better brushing. Once the bone is affected, treatment can control the disease, but lost bone does not usually come back on its own. That is why an early check is useful.</p>
+</section>
+
 <!-- Periodontal Care FIFTH SECTION (3-CARD SECTION) -->
 <section class="rootcanal_fifth_section_wrapper">
 
@@ -1035,7 +1022,7 @@ Treatment
 
                             <img
                                 src="./assets/img/Before-periodontal.png"
-                                alt="Before Dental Implants Treatment"
+                                alt="Before Gum Treatment"
                             >
 
                             <span class="rootcanal_fifth_section_ba_badge">
@@ -1058,7 +1045,7 @@ Treatment
 
                             <img
                                 src="./assets/img/After-periodontal.png"
-                                alt="After Dental Implants Treatment"
+                                alt="After Gum Treatment"
                             >
 
                             <span class="rootcanal_fifth_section_ba_badge">
@@ -1080,7 +1067,7 @@ Treatment
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1250,131 +1237,24 @@ Treatment
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    What is Periodontal Care Treatment?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                It treats gum disease and helps maintain healthy gums.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Is periodontal treatment painful?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                No, treatment is usually comfortable with proper care.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                   How long does gum treatment take?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Usually, treatment takes a few visits.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                   How can I prevent gum disease?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Yes, brushing, flossing, and regular check-ups help prevent it.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "What is Periodontal Care Treatment?" =>
+                                "It is treatment for the gums and bone that hold your teeth. It usually starts with cleaning above and below the gum line.",
+                            "Is periodontal treatment painful?" =>
+                                "The gums can be numbed for deep cleaning. Mild soreness and sensitivity to cold for a few days are common.",
+                            "How long does gum treatment take?" =>
+                                "Simple cleaning may take one visit. Deep cleaning is often done over two or more visits, followed by a check on healing.",
+                            "How can I prevent gum disease?" =>
+                                "Brush twice a day, clean between your teeth and avoid tobacco. Come for regular cleaning, especially if you have diabetes.",
+                            "Why do my gums bleed when I brush?" =>
+                                "The most common reason is plaque along the gum line, which makes the gums swollen. Do not stop brushing. Use a soft brush, and see a dentist if the bleeding goes on for more than a week or two.",
+                            "Can gum disease be cured?" =>
+                                "Early gum disease can be reversed. The later stage, where bone is lost, cannot be reversed, but treatment and good care can slow it down and help you keep your teeth.",
+                            "Are bleeding gums normal during pregnancy?" =>
+                                "They are common, because hormone changes make gums react more to plaque. They still need care. Brush gently, and tell the dentist how many months pregnant you are.",
+                            "How much does gum treatment cost in Kakinada?" =>
+                                "Normal cleaning costs less than deep cleaning below the gums, which may need several visits. The dentist measures your gums first, and then gives you an estimate.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1391,6 +1271,10 @@ Treatment
 
 
 
+
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://www.cdc.gov/oral-health/about/gum-periodontal-disease.html" target="_blank" rel="noopener">US CDC - About periodontal (gum) disease</a>; <a href="https://www.nidcr.nih.gov/health-info/gum-disease" target="_blank" rel="noopener">US NIDCR - Gum disease</a>.</p>
+</div>
 
 <!-- Periodontal Care SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">

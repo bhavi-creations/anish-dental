@@ -1,4 +1,9 @@
-<?php include  'header.php'; ?>
+<?php
+$page_title = "About Anish Dental, Kokila Junction, Kakinada";
+$page_description = "Meet the team at Anish Dental in Kakinada. The clinic is led by two MDS dentists, an endodontist and a children's dentist.";
+$page_url = "https://anishdental.in/about.php";
+include 'header.php';
+?>
 
 <!-- ==========================================================
      ABOUT PAGE - FIRST SECTION
@@ -85,7 +90,7 @@
                     <!-- Description -->
                     <p class="description">
 
-                        At Anish Dental Multispeciality Dental Hospital, we are
+                        At Anish Dental, we are
                         committed to providing exceptional dental care in a
                         comfortable, modern and friendly environment. Our
                         experienced team uses the latest technology and proven
@@ -633,7 +638,7 @@
                         <!-- Image Col -->
                         <div class="col-sm-5">
                             <div class="doctor-img-box">
-                                <img src="./assets/img/ai-doctor-img.png" alt="Dr. Your Name" class="img-fluid">
+                                <img src="./assets/img/ai-doctor-img.png" alt="Dr. Anish Kumar Lagisetti" class="img-fluid">
                             </div>
                         </div>
                         <!-- Info Col -->
@@ -676,7 +681,7 @@
                         <!-- Image Col -->
                         <div class="col-sm-5">
                             <div class="doctor-img-box">
-                                <img src="./assets/img/ai-doctor.png" alt="Dr. Your Name" class="img-fluid">
+                                <img src="./assets/img/ai-doctor.png" alt="Dr. Puja Devi Lagisetti" class="img-fluid">
                             </div>
                         </div>
                         <!-- Info Col -->

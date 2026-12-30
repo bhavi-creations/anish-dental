@@ -1,5 +1,9 @@
 <?php
 require_once __DIR__ . '/includes/form_security.php';
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Anish Dental | Dental Hospital in Kakinada";
+$page_description = "Dental hospital near RTC Complex, Kakinada. Root canal treatment, children's dentistry, aligners, implants and routine dental care. Call 73962 56474.";
+$page_url = "https://anishdental.in/";
 include 'header.php';
 ?>
 
@@ -15,14 +19,14 @@ include 'header.php';
                     ADVANCED CARE &bull; GENTLE TOUCH &bull; HEALTHY SMILES
                 </div>
 
-                <h1 class="index_first_section_main_heading">Confident Smiles</h1>
+                <h1 class="index_first_section_main_heading">Dental Hospital in Kakinada</h1>
 
               
                 <div class="index_first_section_script_title">Start Here</div>
 
                
                 <p class="index_first_section_description">
-                    Expert dental care for you and your family in a comfortable, modern and friendly environment.
+                    Root canal treatment, children's dentistry, aligners, implants and everyday dental care near RTC Complex, Kakinada.
                 </p>
 
                
@@ -125,7 +129,7 @@ include 'header.php';
 
                     <!-- Main Heading -->
                     <h1 class="index_first_section_main_heading">
-                        Confident Smiles
+                        Dental Hospital in Kakinada
                     </h1>
 
                     <!-- Script Heading -->
@@ -135,8 +139,7 @@ include 'header.php';
 
                     <!-- Description -->
                     <p class="index_first_section_description">
-                        Expert dental care for you and your family
-                        in a comfortable, modern and friendly environment.
+                        Root canal treatment, children's dentistry, aligners, implants and everyday dental care near RTC Complex, Kakinada.
                     </p>
 
 
@@ -221,7 +224,7 @@ include 'header.php';
 
                             <div class="index_first_section_pain_content">
 
-                                <h6>Pain-Free Dentistry</h6>
+                                <h6>Gentle Dentistry</h6>
 
                                 <p>
                                     Your comfort is<br>
@@ -296,7 +299,7 @@ include 'header.php';
 
                                     <i class="fa-regular fa-calendar"></i>
 
-                                    <input type="text" class="form-control" id="meassage" name="message" placeholder="Your Meassage" required style="padding: 10px; border-radius: 5px;">
+                                    <input type="text" class="form-control" id="meassage" name="message" placeholder="Your Message" required style="padding: 10px; border-radius: 5px;">
 
 
                                 </div>
@@ -493,7 +496,7 @@ include 'header.php';
                         <div>
                             <h5 class="card-title fw-bold text-dark mb-2">Dental Implants</h5>
                             <p class="card-text text-secondary small mb-4">
-                                Permanent solutions for missing teeth.
+                                A fixed replacement for missing teeth.
                             </p>
                         </div>
                         <div>
@@ -609,7 +612,7 @@ include 'header.php';
             <!-- Card 1: Dental Implants -->
             <div class="col-12 col-sm-6 col-lg-3">
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="dental-implants-treatment-in-kakinada.php">
+                    <a href="dental-implants-treatment-in-kakinada.php" aria-label="Dental Implants" class="text-decoration-none">
                         <div class="card-img-wrapper mb-0">
                             <img src="./assets/img/Dental-implants-bg.png" class="card-img-top img-fluid" alt="Dental Implants">
                         </div>
@@ -623,13 +626,13 @@ include 'header.php';
                             <div>
                                 <h5 class="card-title mb-2">Dental Implants</h5>
                                 <p class="card-text small mb-4">
-                                    Permanent solutions for missing teeth.
+                                    A fixed replacement for missing teeth.
                                 </p>
                             </div>
                             <div>
-                                <a href="dental-implants-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                                <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                     Learn More <i class="fa-solid fa-arrow-right"></i>
-                                </a>
+                                </span>
                             </div>
                         </div>
                     </a>
@@ -639,7 +642,7 @@ include 'header.php';
             <!-- Card 2: Aligners -->
             <div class="col-12 col-sm-6 col-lg-3">
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="clear-aligners-treatment-in-kakinada.php">
+                    <a href="clear-aligners-treatment-in-kakinada.php" aria-label="Clear Aligners" class="text-decoration-none">
                         <div class="card-img-wrapper mb-0">
                             <img src="./assets/img/aligners.png" class="card-img-top img-fluid" alt="Aligners">
                         </div>
@@ -658,9 +661,9 @@ include 'header.php';
                                 </p>
                             </div>
                             <div>
-                                <a href="clear-aligners-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                                <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                     Learn More <i class="fa-solid fa-arrow-right"></i>
-                                </a>
+                                </span>
                             </div>
                         </div>
                     </a>
@@ -671,7 +674,7 @@ include 'header.php';
             <div class="col-12 col-sm-6 col-lg-3">
                 <div class="card treatment-card h-100 p-3 text-center">
 
-                    <a href="dental-veneers-treatment-in-kakinada.php">
+                    <a href="dental-veneers-treatment-in-kakinada.php" aria-label="Dental Veneers" class="text-decoration-none">
                         <div class="card-img-wrapper mb-0">
                             <img src="./assets/img/Dental-Veneers-111.png" class="card-img-top img-fluid" alt="Dental Veneers">
                         </div>
@@ -689,9 +692,9 @@ include 'header.php';
                                 </p>
                             </div>
                             <div>
-                                <a href="dental-veneers-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                                <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                     Learn More <i class="fa-solid fa-arrow-right"></i>
-                                </a>
+                                </span>
                             </div>
                         </div>
                     </a>
@@ -702,7 +705,7 @@ include 'header.php';
             <div class="col-12 col-sm-6 col-lg-3">
                 <div class="card treatment-card h-100 p-3 text-center">
 
-                    <a href="root-canal-treatment-in-kakinada.php">
+                    <a href="root-canal-treatment-in-kakinada.php" aria-label="Root Canal Treatment" class="text-decoration-none">
                         <div class="card-img-wrapper mb-0">
                             <img src="./assets/img/root-canal.png" class="card-img-top img-fluid" alt="Root Canal Treatment">
                         </div>
@@ -721,9 +724,9 @@ include 'header.php';
                                 </p>
                             </div>
                             <div>
-                                <a href="root-canal-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                                <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                     Learn More <i class="fa-solid fa-arrow-right"></i>
-                                </a>
+                                </span>
                             </div>
                         </div>
                     </a>
@@ -789,7 +792,7 @@ include 'header.php';
                        
                         <div class="col-sm-5">
                             <div class="doctor-img-box">
-                                <img src="./assets/img/ai-doctor-img.png" alt="Dr. Your Name" class="img-fluid">
+                                <img src="./assets/img/ai-doctor-img.png" alt="Dr. Anish Kumar Lagisetti" class="img-fluid">
                             </div>
                         </div>
                         
@@ -832,7 +835,7 @@ include 'header.php';
                        
                         <div class="col-sm-5">
                             <div class="doctor-img-box">
-                                <img src="./assets/img/ai-doctor.png" alt="Dr. Your Name" class="img-fluid">
+                                <img src="./assets/img/ai-doctor.png" alt="Dr. Puja Devi Lagisetti" class="img-fluid">
                             </div>
                         </div>
                        
@@ -1024,7 +1027,7 @@ include 'header.php';
                 <h2 class="index_fourth_section_title">Your Smile Is Our Priority</h2>
 
                 <p class="index_fourth_section_desc">
-                    At Anish Dental Multispeciality Dental Hospital, we combine expertise, technology and compassion to deliver the best dental care for you and your loved ones.
+                    At Anish Dental, an endodontist and a children's dentist work together. We explain the problem, the options and the cost before treatment starts.
                 </p>
 
                 
@@ -1143,7 +1146,7 @@ include 'header.php';
                 </h2>
 
                 <p class="index_fourth_section_desc">
-                    At Anish Dental Multispeciality Dental Hospital, we combine expertise, technology and compassion to deliver the <strong>best dental care</strong> for you and your loved ones.
+                    At Anish Dental, an endodontist and a children's dentist work together. We explain the problem, the options and the cost before treatment starts.
                 </p>
 
                 <!-- Icon Badge Feature List -->
@@ -1939,5 +1942,21 @@ include 'header.php';
 
 
 
+
+<section class="container py-5 clinic-faq">
+    <h2>Common questions about Anish Dental</h2>
+    <?php renderFaq([
+        "Where is Anish Dental in Kakinada?" =>
+            "Anish Dental is on RTC Complex Road at Kokila Junction, Kakinada 533003. It is on the 1st floor above Vantillu, beside Carewell Hospital.",
+        "Who are the dentists at Anish Dental?" =>
+            "Dr. Anish Kumar Lagisetti is an endodontist with an MDS in Conservative Dentistry and Endodontics. Dr. Puja Devi Lagisetti is a children's dentist with an MDS in Paedodontics and Preventive Dentistry.",
+        "Which treatments are available?" =>
+            "The clinic provides check-ups, cleaning, fillings, root canal treatment, children's dentistry, gum treatment, clear aligners, implants, bridges, dentures, veneers, whitening and tooth removal.",
+        "How can I book an appointment?" =>
+            "Call or WhatsApp 73962 56474, or send a request from the appointment page of this website.",
+        "What should I bring for my first visit?" =>
+            "Bring your old dental X-rays and reports if you have them, and a list of the medicines you take. Tell the dentist about allergies, diabetes, heart problems or pregnancy.",
+    ], false); ?>
+</section>
 
 <?php include 'footer.php'; ?>

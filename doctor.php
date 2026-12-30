@@ -1,4 +1,9 @@
-<?php include 'header.php'; ?>
+<?php
+$page_title = "Our Dentists: Dr. Anish and Dr. Puja | Anish Dental";
+$page_description = "Dr. Anish Kumar Lagisetti is an endodontist and Dr. Puja Devi Lagisetti is a children's dentist. Read about their training and experience.";
+$page_url = "https://anishdental.in/doctor.php";
+include 'header.php';
+?>
 
 
 
@@ -179,7 +184,7 @@
                         <!-- Main Dental Doctor Image -->
                         <img
                             src="./assets/img/docotr-img.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Our dentists at Anish Dental"
                             class="rootcanal_first_section_img"
                         >
 
@@ -220,9 +225,9 @@
 
 
                         <!-- ==================================================
-                             PRECISION IMPLANT CARD
+                             SPECIALIST DENTISTS
                         =================================================== -->
-                        <!-- <div class="rootcanal_first_section_precision_card">
+                        <div class="rootcanal_first_section_precision_card doctor-specialist-card">
 
 
                             <div class="rootcanal_first_section_precision_icon">
@@ -233,20 +238,19 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                Specialist Dentists
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                Two dentists with<br> MDS degrees
                             </p>
 
 
                             <div class="rootcanal_first_section_precision_line"></div>
 
 
-                        </div> -->
+                        </div>
 
 
                         <!-- Decorative Sparkles -->
@@ -577,7 +581,7 @@
 
                                         <li>
                                             <i class="fa-regular fa-circle-check"></i>
-                                            <span>Phone: 736256474</span>
+                                            <span>Phone: +91 73962 56474</span>
                                         </li>
 
                                         <li>
@@ -874,12 +878,12 @@
 
                                         <li>
                                             <i class="fa-regular fa-circle-check"></i>
-                                            <span>Phone: 736256474</span>
+                                            <span>Phone: +91 73962 56474</span>
                                         </li>
 
                                         <li>
                                             <i class="fa-regular fa-circle-check"></i>
-                                            <span>Anish Dental, RTC Complex Road, Beside Carewell Hospital, Above Apollo Pharmacy, Kokila Junction, Kakinada</span>
+                                            <span>Anish Dental, RTC Complex Road, Beside Carewell Hospital, 1st Floor, above Vantillu, Kokila Junction, Kakinada</span>
                                         </li>
 
                                         <li>

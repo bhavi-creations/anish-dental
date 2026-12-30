@@ -62,7 +62,7 @@
             </div>
 
             <!-- 3. Our Treatments -->
-            <div class="col-lg-3 col-xxl-2 col-md-3 col-6 d-none d-md-block     footer-col-spacing footer-border-right ps-lg-4 pe-lg-3">
+            <div class="col-lg-3 col-xxl-2 col-md-3 col-12 footer-col-spacing footer-border-right ps-lg-4 pe-lg-3">
                 <div class="footer-heading-wrapper">
                     <div class="footer-heading-icon">
                         <i class="fa-solid fa-tooth"></i>
@@ -76,6 +76,12 @@
                     <li><a href="root-canal-treatment-in-kakinada.php"><i class="fa-solid fa-tooth treatment-tooth-icon"></i> Root Canal Treatment</a></li>
                     <li><a href="dental-veneers-treatment-in-kakinada.php"><i class="fa-solid fa-tooth treatment-tooth-icon"></i> Dental Veneers</a></li>
                     <li><a href="pediatric-dentistry-treatment-in-kakinada.php"><i class="fa-solid fa-tooth treatment-tooth-icon"></i> Pediatric Dentistry</a></li>
+                    <li><a href="periodontal-care-treatment-in-kakinada.php"><i class="fa-solid fa-tooth treatment-tooth-icon"></i> Gum Treatment</a></li>
+                    <li><a href="dental-bridge-treatment-in-kakinada.php"><i class="fa-solid fa-tooth treatment-tooth-icon"></i> Dental Bridge</a></li>
+                    <li><a href="dentures-treatment-in-kakinada.php"><i class="fa-solid fa-tooth treatment-tooth-icon"></i> Dentures</a></li>
+                    <li><a href="teeth-whitening-treatment-in-kakinada.php"><i class="fa-solid fa-tooth treatment-tooth-icon"></i> Teeth Whitening</a></li>
+                    <li><a href="oral-surgery-treatment-in-kakinada.php"><i class="fa-solid fa-tooth treatment-tooth-icon"></i> Oral Surgery</a></li>
+                    <li><a href="wisdom-teeth-treatment-in-kakinada.php"><i class="fa-solid fa-tooth treatment-tooth-icon"></i> Wisdom Teeth</a></li>
                 </ul>
             </div>
 
@@ -133,7 +139,7 @@
                 <div class="col-12 text-center">
                     <div class="copyright-content">
                         <i class="fa-solid fa-shield-halved copyright-shield"></i>
-                        <span>© <?php echo date('Y'); ?> Anish Dental Multispeciality Dental Hospital. All Rights Reserved.</span>
+                        <span>© <?= date("Y") ?> Anish Dental. All Rights Reserved.</span>
                     </div>
                     <div class="copyright-bottom-accent">
                         <span class="accent-line"></span>
@@ -458,6 +464,17 @@ function toggleFAQ(button) {
 <?php if (defined('DENTAL_HAS_PROTECTED_FORM')): ?>
 <script src="assets/form-security.js"></script>
 <?php endif; ?>
+<script>
+document.addEventListener('click', function (event) {
+    const link = event.target.closest('a[href]');
+    if (!link || typeof gtag !== 'function') return;
+    if (link.protocol === 'tel:') {
+        gtag('event', 'phone_click', { page: location.pathname });
+    } else if (['wa.me', 'api.whatsapp.com'].includes(link.hostname)) {
+        gtag('event', 'whatsapp_click', { page: location.pathname });
+    }
+});
+</script>
 </body>
 
 </html>

@@ -1,4 +1,9 @@
-<?php include 'header.php';?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Clear Aligners in Kakinada | Anish Dental";
+$page_description = "Clear aligners straighten teeth without metal braces. Learn who they suit, daily wearing time, eating, cleaning and why retainers matter.";
+$page_url = "https://anishdental.in/clear-aligners-treatment-in-kakinada.php";
+include 'header.php';?>
 
 <!-- Aligners HERO FIRST SECTION -->
 <section class="rootcanal_first_section_wrapper">
@@ -15,24 +20,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            Aligners Treatment
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -45,7 +32,7 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                        Aligners
+                        Clear Aligners in Kakinada
                     </h1>
 
 
@@ -86,7 +73,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                            class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -194,7 +181,7 @@
                         <!-- Main Dental Implant Image -->
                         <img
                             src="./assets/img/Aligners-bg.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Clear Aligners"
                             class="rootcanal_first_section_img"
                         >
 
@@ -248,13 +235,12 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                Planned Tooth Movement
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                Each set of aligners is made<br> for your teeth
                             </p>
 
 
@@ -286,6 +272,8 @@
 
 </section>
 
+<?php renderTreatmentPath("Clear Aligners", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -300,7 +288,7 @@
         <div class="rootcanal_second_section_header">
 
             <div class="rootcanal_second_section_small_title">
-                WHY ALIGNERS?
+                WHY CLEAR ALIGNERS?
             </div>
 
             <div class="rootcanal_second_section_header_divider">
@@ -310,13 +298,11 @@
             </div>
 
             <h2 class="rootcanal_second_section_main_title">
-                Strong Roots for a
-                <span>Confident Smile</span>
+                Straighter Teeth, <span>Without Metal Braces</span>
             </h2>
 
             <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced Aligners for a healthier,
-                natural and lasting smile.
+                Aligners can be taken out for meals and brushing, and most people hardly notice them.
             </p>
 
         </div>
@@ -567,6 +553,8 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">Clear aligners are thin, removable plastic trays that move teeth little by little. Each set is worn for about one or two weeks, for around 22 hours a day. They suit many mild and moderate cases, but some bite problems need braces.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     Clear aligners use a series of custom-made, transparent trays to gently and gradually move teeth into their planned positions. They are removable, discreet, and can make everyday brushing and flossing easier during treatment.
@@ -613,7 +601,7 @@
 
                         <img
                             src="./assets/img/icons/aligners-icon.png"
-                            alt="Dental Implant"
+                            alt="Clear Aligners"
                             class="rootcanal_third_section_implant_img"
                         >
 
@@ -750,7 +738,7 @@
 
                             <img
                                 src="./assets/img/icons/dental-bridge-step-2.png"
-                                alt="Implant Placement"
+                                alt=""
                             >
 
                         </div>
@@ -994,6 +982,13 @@
 
 
 
+<section class="container py-4 treatment-info">
+    <h2>What daily life with aligners is like</h2>
+    <p>Aligners are usually worn for about 22 hours a day. You take them out to eat and brush. Keep them in their case, not in a tissue, because that is how many get thrown away.</p>
+    <p>Some teeth need small tooth-coloured bumps called attachments, which help the aligner hold the tooth. When treatment ends you will need a retainer, or the teeth can slowly move back.</p>
+    <p>If you find it hard to wear something for most of the day, tell us at the first visit. Another option may suit you better.</p>
+</section>
+
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
      DENTAL IMPLANTS - FIFTH SECTION
@@ -1057,7 +1052,7 @@
 
                             <img
                                 src="./assets/img/aligners-before.png"
-                                alt="Before Dental Implants Treatment"
+                                alt="Before Clear Aligners"
                             >
 
                             <span class="rootcanal_fifth_section_ba_badge">
@@ -1080,7 +1075,7 @@
 
                             <img
                                 src=" ./assets/img/aligners-after.png"
-                                alt="After Dental Implants Treatment"
+                                alt="After Clear Aligners"
                             >
 
                             <span class="rootcanal_fifth_section_ba_badge">
@@ -1102,7 +1097,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1271,131 +1266,24 @@
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Are clear aligners suitable for me?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                               Yes, aligners suit many people with mild to moderate alignment issues.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long does clear aligner treatment take?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Usually, treatment takes several months.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Are clear aligners painful?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                No, mild pressure may occur as teeth move.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false"
-                            >
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Can I eat normally with clear aligners?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                No, remove aligners before eating.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "Are clear aligners suitable for me?" =>
+                                "They work well for many crowded, spaced or slightly crooked teeth. Difficult bite problems may need braces instead. An examination will tell you which one fits your case.",
+                            "How long does clear aligner treatment take?" =>
+                                "Small corrections can take a few months. Larger ones often take a year or more. You will be given an estimate after your teeth are checked.",
+                            "Are clear aligners painful?" =>
+                                "A new set feels tight for a day or two. Strong pain or a cut on the gum is not normal, so let us know.",
+                            "Can I eat normally with clear aligners?" =>
+                                "Yes, because you take them out to eat. Brush before you put them back. Plain water is fine while wearing them.",
+                            "How much do clear aligners cost in Kakinada?" =>
+                                "The cost depends on how much your teeth have to move, how many sets you need and the brand. Ask if check-ups, extra sets and the retainer are included. We can give you an estimate after a check-up.",
+                            "Are clear aligners better than braces?" =>
+                                "Aligners are less visible and can be removed for meals. Braces can be faster and work better for some difficult cases. They also do not depend on you remembering to wear them.",
+                            "Can clear aligners close gaps between teeth?" =>
+                                "They can close many small and medium gaps. The dentist also has to check why the gap is there, because gum disease or a missing tooth needs its own treatment.",
+                            "What happens if I do not wear my aligners enough?" =>
+                                "The teeth may not move as planned, and the next set may not fit. Treatment then takes longer. If you missed several days, call the clinic before you change to the next set.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1415,6 +1303,11 @@
     </div> -->
 
 
+
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://my.clevelandclinic.org/health/treatments/clear-aligners" target="_blank" rel="noopener">Cleveland Clinic - Clear aligners</a>; <a href="https://aaoinfo.org/whats-trending/orthodontic-treatment-with-clear-aligners/" target="_blank" rel="noopener">American Association of Orthodontists - Clear aligners</a>.</p>
+    <p>Read more: <a href="https://anishdental.in/fullblog.php?slug=7-things-you-must-know-before-starting-invisalign-6">our article on this topic</a>.</p>
+</div>
 
 <!-- Aligners SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">

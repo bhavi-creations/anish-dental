@@ -358,6 +358,21 @@ a {
     transform: translateX(4px) !important;
 }
 
+@media (max-width: 767.98px) {
+    .rootcanal_first_section_precision_card.doctor-specialist-card {
+        left: 20px;
+        right: auto;
+    }
+
+    .treatment-links-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
+        column-gap: 12px;
+        /* Keep the links clear of the fixed contact buttons. */
+        margin-right: 65px;
+    }
+}
+
 /* List Icon Styles */
 .list-arrow {
     color: #e29b27;
@@ -29486,6 +29501,7 @@ This keeps current image exactly as it is.
 .rootcanal_fifth_section_faq_item .faq_answer {
     display: block !important;
 
+    margin-top: 0 !important;
     max-height: 0 !important;
     overflow: hidden !important;
 
@@ -29511,7 +29527,7 @@ This keeps current image exactly as it is.
 
     display: block !important;
 
-    max-height: 180px !important;
+    max-height: none !important;
 
     opacity: 1 !important;
     visibility: visible !important;
@@ -30482,4 +30498,47 @@ form[data-form-protected] button:disabled {
     margin: 0 auto;
     max-width: 800px; /* or 100% */
     width: 100%;
+}
+
+.rootcanal_third_section_desc + .rootcanal_third_section_desc {
+    margin-top: 1rem !important;
+}
+
+.treatment-info,
+.clinic-faq {
+    color: #364b54;
+    font: 400 15px/1.72 'Poppins', sans-serif;
+}
+
+.treatment-info h2,
+.clinic-faq h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    color: #003b32;
+    margin-bottom: 1rem;
+}
+
+.clinic-faq h3,
+.treatment-references,
+nav[aria-label="Page path"] {
+    color: #003b32;
+}
+
+.treatment-references a,
+nav[aria-label="Page path"] a {
+    color: #006458;
+    text-decoration: underline;
+}
+
+/* Keep all eight questions within the existing three-card layout. */
+@media (min-width: 992px) {
+    .rootcanal_fifth_section_faq_item button.faq_question_row {
+        min-height: 48px;
+        padding-block: 9px;
+    }
+}
+
+.rootcanal_fifth_section_faq_item button.faq_question_row:focus-visible {
+    outline: 2px solid #006458;
+    outline-offset: -3px;
 }

@@ -1,4 +1,10 @@
-<?php include 'header.php'; ?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Wisdom Teeth Removal in Kakinada | Anish Dental";
+$page_description = "Not every wisdom tooth needs removal. Learn when a dentist may suggest it, how it is done and how to look after the area while it heals.";
+$page_url = "https://anishdental.in/wisdom-teeth-treatment-in-kakinada.php";
+include 'header.php';
+?>
 
 <!-- Dental Implants HERO FIRST SECTION -->
 <!-- ==========================================================
@@ -19,24 +25,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            Wisdom Teeth
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -49,13 +37,13 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                        Wisdom Teeth Treatment
+                        Wisdom Teeth Removal in Kakinada
                     </h1>
 
 
                     <!-- Gold Subtitle -->
                     <h2 class="rootcanal_first_section_subtitle">
-                        Painless & Safe Third Molar Removal Solutions
+                        Careful Removal When It Is Needed
                     </h2>
 
 
@@ -90,7 +78,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                             class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -198,7 +186,7 @@
                         <!-- Main Dental Implant Image -->
                         <img
                             src="./assets/img/wisdom-teeth-bg.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Wisdom Teeth Removal"
                             class="rootcanal_first_section_img">
 
 
@@ -251,13 +239,12 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                X-Ray Before Removal
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                We check the roots and nearby<br> nerves first
                             </p>
 
 
@@ -289,6 +276,8 @@
 
 </section>
 
+<?php renderTreatmentPath("Wisdom Teeth Removal", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -296,34 +285,6 @@
 <section class="rootcanal_second_section_wrapper">
 
     <div class="container">
-
-        <!-- ==================================================
-             SECTION HEADER
-        =================================================== -->
-        <!-- <div class="rootcanal_second_section_header">
-
-            <div class="rootcanal_second_section_small_title">
-                WHY DENTAL IMPLANTS?
-            </div>
-
-            <div class="rootcanal_second_section_header_divider">
-                <span></span>
-                <i></i>
-                <span></span>
-            </div>
-
-            <h2 class="rootcanal_second_section_main_title">
-                Strong Roots for a
-                <span>Confident Smile</span>
-            </h2>
-
-            <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced dental implants for a healthier,
-                natural and lasting smile.
-            </p>
-
-        </div> -->
-
 
         <!-- ==================================================
              FIVE BENEFIT CARDS
@@ -349,7 +310,7 @@
                     <div class="rootcanal_second_section_content">
 
                         <h3 class="rootcanal_second_section_title">
-                            Instant Pain Relief
+                            Relief from Repeated Pain
 
                         </h3>
 
@@ -451,7 +412,7 @@
                     <div class="rootcanal_second_section_content">
 
                         <h3 class="rootcanal_second_section_title">
-                            Painless Surgical Tech
+                            Local Anaesthesia
 
                         </h3>
 
@@ -575,6 +536,8 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">A wisdom tooth is removed when it causes repeated pain, infection, decay or damage to the next tooth. If it is healthy and easy to clean, it can usually stay. Most people get back to normal activities within a few days.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     Wisdom teeth, or third molars, are the last set of permanent teeth to emerge, usually between ages 17 and 25. Due to limited jaw space, these teeth often become impacted (trapped under gums/bone), grow at awkward angles, or partially erupt. This can lead to severe toothache, jaw stiffness, gum infections, and damage to nearby healthy teeth. Early evaluation and gentle extraction help safeguard your overall oral health.
@@ -615,7 +578,7 @@
 
                         <img
                             src="./assets/img/icons/wisdom-tooth.png"
-                            alt="Dental Implant"
+                            alt="Wisdom Teeth Removal"
                             class="rootcanal_third_section_implant_img">
 
                     </div>
@@ -814,7 +777,7 @@
 
                     <p class="rootcanal_fourth_section_step_desc">
 
-                        Targeted numbing ensures a completely painless surgical experience during extraction.
+                        The area is numbed before the tooth is removed, so you should not feel sharp pain.
 
                     </p>
 
@@ -938,7 +901,7 @@
                     <div class="rootcanal_fourth_section_circle_wrap">
 
                         <span class="rootcanal_fourth_section_badge">
-                            5
+                            6
                         </span>
 
                         <div class="rootcanal_fourth_section_icon">
@@ -985,6 +948,12 @@
 
 
 
+
+<section class="container py-4 treatment-info">
+    <h2>Caring for the area after removal</h2>
+    <p>Bite on the gauze for as long as you were told. For the first day, do not rinse hard, spit or touch the area, because the blood clot protects the wound. From the next day, rinse gently with warm salt water if the dentist advises it.</p>
+    <p>Call the clinic if bleeding continues, if pain becomes stronger after two or three days, or if you have fever or trouble opening your mouth. If you have trouble breathing or swallowing, go to a hospital straight away.</p>
+</section>
 
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
@@ -1049,7 +1018,7 @@
 
                             <img
                                 src="./assets/img/wisdom-teeth-before.png"
-                                alt="Before Dental Implants Treatment">
+                                alt="Before Wisdom Teeth Removal">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 BEFORE
@@ -1071,7 +1040,7 @@
 
                             <img
                                 src="./assets/img/wisdom-teeth-after.png"
-                                alt="After Dental Implants Treatment">
+                                alt="After Wisdom Teeth Removal">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 AFTER
@@ -1092,7 +1061,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1264,133 +1233,24 @@
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Is wisdom tooth removal painful?
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                No, anesthesia helps minimize discomfort.
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long does the recovery process take?
-
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Usually, recovery takes a few days to a week.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Do all wisdom teeth need to be extracted?
-
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                No, removal is needed only when problems occur.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    What foods should I eat after surgery?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-
-
-                                Choose soft, cool foods during recovery.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "Is wisdom tooth removal painful?" =>
+                                "The area is numbed, so you should not feel sharp pain. The jaw can be sore and stiff for a few days afterwards.",
+                            "How long does the recovery process take?" =>
+                                "Most people feel better within a week. The gum takes longer to heal fully, especially after an impacted tooth is removed.",
+                            "Do all wisdom teeth need to be extracted?" =>
+                                "No. A healthy wisdom tooth that you can clean properly can usually stay. Removal is considered for repeated pain, infection, decay or damage to the next tooth.",
+                            "What foods should I eat after surgery?" =>
+                                "Soft, cool food such as curd rice, idli or soup that is not hot. Do not use a straw or smoke for the first few days.",
+                            "How much does wisdom tooth removal cost in Kakinada?" =>
+                                "A wisdom tooth that has come out fully is easier and costs less to remove than one stuck in the bone. An X-ray shows which type it is. We can give you an estimate after a check-up.",
+                            "Can wisdom tooth pain go away on its own?" =>
+                                "Mild pain while the tooth is coming out may settle. Pain that keeps returning, swelling or a bad taste can mean infection, and it needs a check-up.",
+                            "Can a wisdom tooth cause ear or jaw pain?" =>
+                                "Yes. Pain from a lower wisdom tooth can spread to the jaw, the ear or the side of the head. Ear pain also has other causes, so see a doctor if the dentist finds no problem.",
+                            "When can I go back to work after wisdom tooth removal?" =>
+                                "Many people return the next day. After a difficult removal, plan for one to three days of rest.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1407,6 +1267,10 @@
 
 
 
+
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/" target="_blank" rel="noopener">NHS - Wisdom tooth removal</a>; <a href="https://my.clevelandclinic.org/health/diseases/22296-impacted-wisdom-teeth" target="_blank" rel="noopener">Cleveland Clinic - Impacted wisdom teeth</a>.</p>
+</div>
 
 <!-- Dental Implants SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">

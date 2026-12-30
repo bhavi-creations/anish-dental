@@ -1,17 +1,33 @@
+<?php
+$page_title = $page_title ?? 'Anish Dental | Dental Hospital in Kakinada';
+$page_description = $page_description ?? 'Dental hospital near RTC Complex, Kakinada. Call 73962 56474.';
+$page_url = $page_url ?? 'https://anishdental.in/';
+$analytics_id = getenv('ANISH_GA4_ID') ?: '';
+?>
 <!DOCTYPE html>
-<html lang="te">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anish Dental Hospital</title>
+    <title><?= htmlspecialchars($page_title) ?></title>
+    <?php if (isset($page_base)): ?>
+    <base href="<?= htmlspecialchars($page_base) ?>">
+    <?php endif; ?>
+    <meta name="description" content="<?= htmlspecialchars($page_description) ?>">
+    <link rel="canonical" href="<?= htmlspecialchars($page_url) ?>">
+    <meta property="og:type" content="<?= htmlspecialchars($og_type ?? 'website') ?>">
+    <meta property="og:site_name" content="Anish Dental">
+    <meta property="og:title" content="<?= htmlspecialchars($page_title) ?>">
+    <meta property="og:description" content="<?= htmlspecialchars($page_description) ?>">
+    <meta property="og:url" content="<?= htmlspecialchars($page_url) ?>">
+    <?php if (is_file(__DIR__ . '/assets/img/share-image.jpg')): ?>
+    <meta property="og:image" content="https://anishdental.in/assets/img/share-image.jpg">
+    <?php endif; ?>
     <link rel="stylesheet" href="./assets/style.css">
 
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Font Awesome 6 Icons (For Phone, Mail, Location, Clock, Social Icons) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <link rel="icon" href="./assets/img/favicon-logo.png" type="image/x-icon">
     <!-- Google Fonts for Hero Section -->
@@ -26,11 +42,6 @@
 <link rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-      <meta name="title" content="Anish Dental Multispeciality Hospital | Dentist in Kakinada">
-      <meta name="description" content="Anish Dental Multispeciality Hospital in Kakinada offers advanced dental care including dental implants, aligners, veneers, root canal treatment and pediatric dentistry.">
-    <meta name="keywords" content="dentist in Kakinada, dental hospital in Kakinada, dental clinic in Kakinada, best dentist in Kakinada, multispeciality dental hospital Kakinada, dental implants Kakinada, root canal treatment Kakinada, teeth aligners Kakinada, dental veneers Kakinada, pediatric dentist Kakinada">
-
-    <link rel="canonical" href="https://anishdental.in/" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,6 +51,13 @@
   "url": "https://anishdental.in/",
   "email": "anishdentalhospital@gmail.com",
   "telephone": "+917396256474",
+  "alternateName": "Anish Multispeciality Dental Hospital",
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Anish+Dental+Kakinada",
+  "geo": { "@type": "GeoCoordinates", "latitude": 16.9700312, "longitude": 82.2400098 },
+  "employee": [
+    { "@type": "Person", "name": "Dr. Anish Kumar Lagisetti", "jobTitle": "Endodontist" },
+    { "@type": "Person", "name": "Dr. Puja Devi Lagisetti", "jobTitle": "Paedodontist" }
+  ],
   "priceRange": "₹₹",
   "medicalSpecialty": "Dentistry",
   "address": {
@@ -90,6 +108,9 @@
   gtag('js', new Date());
 
   gtag('config', 'AW-17599051962');
+  <?php if (preg_match('/^G-[A-Z0-9]+$/D', $analytics_id)): ?>
+  gtag('config', <?= json_encode($analytics_id) ?>);
+  <?php endif; ?>
 </script>    
 
 <!-- Event snippet for Submit lead form conversion page -->
@@ -115,12 +136,12 @@
                 <a href="https://share.google/fEYS5GnsmuhLRFoaB" target="_blank">
                     <div class="top-info-item">
                         <i class="fa-solid fa-location-dot icon-gold"></i>
-                        <span>Kokila center, kakinada</span>
+                        <span>Kokila Junction, Kakinada</span>
                     </div>
                 </a>
                 <div class="top-info-item">
                     <i class="fa-solid fa-phone"></i>
-                    <a href="tel:+917396256474">+91 7396256474</a>
+                    <a href="tel:+917396256474">+91 73962 56474</a>
                 </div>
                 <div class="top-info-item">
                     <i class="fa-regular fa-envelope"></i>
@@ -149,12 +170,12 @@
     <marquee behavior="" direction="" class="top-info-item d-block d-lg-none">
         <div class="top-info-item">
             <i class="fa-solid fa-location-dot icon-gold"></i>
-            <span>Kokila center, Kakinada</span>
+            <span>Kokila Junction, Kakinada</span>
         </div>
         &nbsp; &nbsp; / &nbsp; &nbsp;
         <div class="top-info-item">
             <i class="fa-solid fa-phone"></i>
-            <a href="tel:+917396256474" style="color:white">+91 7396256474</a>
+            <a href="tel:+917396256474" style="color:white">+91 73962 56474</a>
         </div>
         &nbsp; &nbsp; / &nbsp; &nbsp;
         <div class="top-info-item">

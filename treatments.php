@@ -1,4 +1,9 @@
-<?php include 'header.php'; ?>
+<?php
+$page_title = "Dental Treatments in Kakinada | Anish Dental";
+$page_description = "See the dental treatments available at Anish Dental, Kakinada, from check-ups, cleaning and fillings to root canal, implants, dentures and aligners.";
+$page_url = "https://anishdental.in/treatments.php";
+include 'header.php';
+?>
 
 
 
@@ -31,7 +36,7 @@
                         </span>
 
                         <span class="contactus_first_section_title_gold">
-                            Complete Care For Every Smile
+                            in Kakinada
                         </span>
 
                     </h1>
@@ -94,7 +99,7 @@
                     <!-- CLINIC IMAGE -->
                     <img
                         src="./assets/img/g1.png"
-                        alt="Anish Dental Multispeciality Dental Hospital"
+                        alt="Anish Dental"
                         class="contactus_first_section_main_img">
 
                     <!-- GREEN IMAGE OVERLAY -->
@@ -108,7 +113,7 @@
 
                         <img
                             src="./assets/img/Anish Logo 1224 X 260@3x.png"
-                            alt="Anish Dental Multispeciality Dental Hospital"
+                            alt="Anish Dental"
                             class="contactus_first_section_brand_logo_img"
                         >
 
@@ -266,7 +271,7 @@
                  CARD 1 - DENTAL IMPLANTS
             =================================================== -->
             <div class="col-12 col-sm-6 col-lg-3">
-                <a href="dental-implants-treatment-in-kakinada.php">
+                <a href="dental-implants-treatment-in-kakinada.php" aria-label="Dental Implants" class="text-decoration-none">
 
                     <div class="card treatment-card h-100 p-3 text-center">
 
@@ -294,15 +299,15 @@
                                 </h5>
 
                                 <p class="card-text">
-                                    Permanent solutions for missing teeth.
+                                    A fixed replacement for missing teeth.
                                 </p>
 
                             </div>
 
-                            <a href="dental-implants-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button ">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button ">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
 
@@ -318,7 +323,7 @@
             <div class="col-12 col-sm-6 col-lg-3">
 
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="clear-aligners-treatment-in-kakinada.php">
+                    <a href="clear-aligners-treatment-in-kakinada.php" aria-label="Clear Aligners" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -348,10 +353,10 @@
 
                             </div>
 
-                            <a href="clear-aligners-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -367,7 +372,7 @@
             <div class="col-12 col-sm-6 col-lg-3">
 
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="dental-veneers-treatment-in-kakinada.php">
+                    <a href="dental-veneers-treatment-in-kakinada.php" aria-label="Dental Veneers" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -398,10 +403,10 @@
 
                             </div>
 
-                            <a href="dental-veneers-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -416,7 +421,7 @@
             <div class="col-12 col-sm-6 col-lg-3">
 
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="root-canal-treatment-in-kakinada.php">
+                    <a href="root-canal-treatment-in-kakinada.php" aria-label="Root Canal Treatment" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -447,10 +452,10 @@
 
                             </div>
 
-                            <a href="root-canal-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -466,7 +471,7 @@
             <div class="col-12 col-sm-6 col-lg-3">
 
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="dental-bridge-treatment-in-kakinada.php">
+                    <a href="dental-bridge-treatment-in-kakinada.php" aria-label="Dental Bridges" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -496,10 +501,10 @@
 
                             </div>
 
-                            <a href="dental-bridge-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -514,7 +519,7 @@
             <div class="col-12 col-sm-6 col-lg-3">
 
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="pediatric-dentistry-treatment-in-kakinada.php">
+                    <a href="pediatric-dentistry-treatment-in-kakinada.php" aria-label="Children's Dentistry" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -545,10 +550,10 @@
 
                             </div>
 
-                            <a href="pediatric-dentistry-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -563,7 +568,7 @@
             <div class="col-12 col-sm-6 col-lg-3">
 
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="periodontal-care-treatment-in-kakinada.php">
+                    <a href="periodontal-care-treatment-in-kakinada.php" aria-label="Gum Treatment" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -594,10 +599,10 @@
 
                             </div>
 
-                            <a href="periodontal-care-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -612,7 +617,7 @@
             <div class="col-12 col-sm-6 col-lg-3">
 
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="oral-surgery-treatment-in-kakinada.php">
+                    <a href="oral-surgery-treatment-in-kakinada.php" aria-label="Oral Surgery" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -643,10 +648,10 @@
 
                             </div>
 
-                            <a href="oral-surgery-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -662,7 +667,7 @@
 
                 <div class="card treatment-card h-100 p-3 text-center">
 
-                    <a href="teeth-whitening-treatment-in-kakinada.php">
+                    <a href="teeth-whitening-treatment-in-kakinada.php" aria-label="Teeth Whitening" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -688,15 +693,15 @@
                                 </h5>
 
                                 <p class="card-text">
-                                    Brighter, whiter smile in just one visit.
+                                    Lightens many common stains.
                                 </p>
 
                             </div>
 
-                            <a href="teeth-whitening-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -711,7 +716,7 @@
             <div class="col-12 col-sm-6 col-lg-3">
 
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="dentures-treatment-in-kakinada.php">
+                    <a href="dentures-treatment-in-kakinada.php" aria-label="Dentures" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -741,10 +746,10 @@
 
                             </div>
 
-                            <a href="dentures-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -759,7 +764,7 @@
             <div class="col-12 col-sm-6 col-lg-3">
 
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="general-dentistry-treatment-in-kakinada.php">
+                    <a href="general-dentistry-treatment-in-kakinada.php" aria-label="General Dentistry" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -790,10 +795,10 @@
 
                             </div>
 
-                            <a href="general-dentistry-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -808,7 +813,7 @@
             <div class="col-12 col-sm-6 col-lg-3">
 
                 <div class="card treatment-card h-100 p-3 text-center">
-                    <a href="wisdom-teeth-treatment-in-kakinada.php">
+                    <a href="wisdom-teeth-treatment-in-kakinada.php" aria-label="Wisdom Teeth Removal" class="text-decoration-none">
 
                         <div class="card-img-wrapper">
 
@@ -833,15 +838,15 @@
                                 </h5>
 
                                 <p class="card-text">
-                                    Wisdom teeth are the final teeth to appear.
+                                    Check-up and removal when needed.
                                 </p>
 
                             </div>
 
-                            <a href="wisdom-teeth-treatment-in-kakinada.php" class="btn-appointment-custom d-flex justify-content-center service-button">
+                            <span class="btn-appointment-custom d-flex justify-content-center service-button">
                                 Learn More
                                 <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            </span>
 
                         </div>
                     </a>
@@ -915,7 +920,7 @@
                         </div>
                         <h3 class="treatments_secound_section_card_title">Dental Implants</h3>
                         <p class="treatments_secound_section_card_desc">
-                            Permanent solutions for missing teeth.
+                            A fixed replacement for missing teeth.
                         </p>
                     </div>
                     <a href="dental-implants.php" class="treatments_secound_section_link">
@@ -1068,7 +1073,7 @@
                         </div>
                         <h3 class="treatments_secound_section_card_title">Teeth Whitening</h3>
                         <p class="treatments_secound_section_card_desc">
-                            Brighter, whiter smile in just one visit.
+                            Lightens many common stains.
                         </p>
                     </div>
                     <a href="teeth-whitening.php" class="treatments_secound_section_link">
@@ -1126,7 +1131,7 @@
                         </div>
                         <h3 class="treatments_secound_section_card_title">Wisdom teeth</h3>
                         <p class="treatments_secound_section_card_desc">
-                            Wisdom teeth are the final teeth to appear.
+                            Check-up and removal when needed.
                         </p>
                     </div>
                     <a href="wisdom-teeth.php" class="treatments_secound_section_link">
@@ -1449,11 +1454,7 @@
 
 
                         <p class="treatments_fourth_section_badge_text">
-                            Safe, Accurate
-                            <br>
-                            & Painless
-                            <br>
-                            Treatments
+                            Careful Diagnosis<br> and Comfortable<br> Treatment
                         </p>
 
 

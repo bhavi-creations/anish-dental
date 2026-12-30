@@ -1,0 +1,11 @@
+RewriteEngine On
+
+RewriteRule ^aligners-treatment-in-kakinada\.php$ https://anishdental.in/clear-aligners-treatment-in-kakinada.php [R=301,L]
+RewriteCond %{HTTP_HOST} ^www\.anishdental\.in$ [NC]
+RewriteRule ^ https://anishdental.in%{REQUEST_URI} [R=301,L,NE]
+
+ErrorDocument 404 /404.php
+# The local XAMPP site runs in a subdirectory.
+<If "%{REQUEST_URI} =~ m#^/anish-dental/#">
+    ErrorDocument 404 /anish-dental/404.php
+</If>

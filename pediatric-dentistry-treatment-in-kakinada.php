@@ -1,4 +1,10 @@
-<?php include 'header.php'; ?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Children's Dentist in Kakinada | Anish Dental";
+$page_description = "Dental care for children in Kakinada by an MDS paediatric dentist. First visit, milk teeth, cavities, fluoride and tips for a nervous child.";
+$page_url = "https://anishdental.in/pediatric-dentistry-treatment-in-kakinada.php";
+include 'header.php';
+?>
 
 <!-- Dental Implants HERO FIRST SECTION -->
 <!-- ==========================================================
@@ -19,25 +25,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            Pediatric Dentistry
-
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -50,7 +37,7 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                        Pediatric Dentistry Treatment
+                        Children's Dentist in Kakinada
                     </h1>
 
 
@@ -91,7 +78,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                             class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -199,7 +186,7 @@
                         <!-- Main Dental Implant Image -->
                         <img
                             src="./assets/img/pediatric.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Children's Dentistry"
                             class="rootcanal_first_section_img">
 
 
@@ -252,13 +239,12 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                Gentle Care for Children
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                Treatment by an MDS<br> paediatric dentist
                             </p>
 
 
@@ -290,6 +276,8 @@
 
 </section>
 
+<?php renderTreatmentPath("Children's Dentistry", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -304,7 +292,7 @@
         <div class="rootcanal_second_section_header">
 
             <div class="rootcanal_second_section_small_title">
-                WHY Pediatric Dentistry IMPLANTS?
+                WHY A CHILDREN'S DENTIST?
             </div>
 
             <div class="rootcanal_second_section_header_divider">
@@ -314,13 +302,11 @@
             </div>
 
             <h2 class="rootcanal_second_section_main_title">
-                Strong Roots for a
-                <span>Confident Smile</span>
+                Small Teeth <span>Need Care Too</span>
             </h2>
 
             <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced dental implants for a healthier,
-                natural and lasting smile.
+                Milk teeth help a child eat, speak and keep space for the adult teeth that follow.
             </p>
 
         </div>
@@ -571,6 +557,8 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">Children should see a dentist by their first birthday, or when the first tooth comes in. A children's dentist checks the milk teeth, treats cavities, and shows parents how to brush and what food to limit. Regular visits also help a child feel less afraid.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     Children need specialized dental care as their teeth, jaws, and oral habits continue to develop. Pediatric Dentistry focuses on maintaining healthy teeth, preventing cavities, treating common childhood dental problems, and creating a positive dental experience for children.
@@ -610,7 +598,7 @@
 
                         <img
                             src="./assets/img/icons/child-dentistry.png"
-                            alt="Dental Implant"
+                            alt="Children's Dentistry"
                             class="rootcanal_third_section_implant_img">
 
                     </div>
@@ -938,7 +926,7 @@
 
 
                     <h3 class="rootcanal_fourth_section_step_title">
-                        Oral Health Guidance
+                        Regular Follow-Up
                     </h3>
 
 
@@ -964,6 +952,13 @@
 
 
 
+
+<section class="container py-4 treatment-info">
+    <h2>Preparing your child for the first visit</h2>
+    <p>Keep it simple. Tell your child that the dentist will count their teeth. Avoid words like injection or pain, and do not use the dentist as a threat. A morning visit is often easier for small children.</p>
+    <p>Milk teeth matter even though they fall out. A decayed milk tooth can hurt, get infected and affect the space for the adult tooth.</p>
+    <p>Children are treated by Dr. Puja Devi Lagisetti, MDS in Paedodontics and Preventive Dentistry. Tell her in advance if your child is very anxious or has special needs.</p>
+</section>
 
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
@@ -1028,7 +1023,7 @@
 
                             <img
                                 src="./assets/img/Before-pediatric.png"
-                                alt="Before Dental Implants Treatment">
+                                alt="Before Children's Dentistry">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 BEFORE
@@ -1049,8 +1044,8 @@
                         <div class="rootcanal_fifth_section_ba_box">
 
                             <img
-                                src="./assets/img/after-pediatric.png"
-                                alt="After Dental Implants Treatment">
+                                src="./assets/img/After-pediatric.png"
+                                alt="After Children's Dentistry">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 AFTER
@@ -1071,7 +1066,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1244,127 +1239,24 @@
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    When should my child first visit a dentist?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Usually, by the first birthday.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How often should children have dental check-ups?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Usually, by the first birthday.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How can I prevent cavities in my child's teeth?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Yes, brushing and limiting sugary foods help prevent cavities.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Are dental treatments safe for children?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Yes, treatments are safe when properly planned.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "When should my child first visit a dentist?" =>
+                                "By the first birthday, or within six months of the first tooth. Early visits are short and help your child get used to the clinic.",
+                            "How often should children have dental check-ups?" =>
+                                "Every six months suits most children. A child who gets cavities easily may need to come more often.",
+                            "How can I prevent cavities in my child's teeth?" =>
+                                "Help your child brush twice a day with a small amount of fluoride toothpaste. Keep sweets and juice to mealtimes, and avoid a milk bottle in bed.",
+                            "Are dental treatments safe for children?" =>
+                                "Yes, when they are planned for the child's age, weight and health. Tell the dentist about allergies, medicines and past illnesses.",
+                            "Which dentist treats children at Anish Dental in Kakinada?" =>
+                                "Dr. Puja Devi Lagisetti treats children. She has an MDS in Paedodontics and Preventive Dentistry, which is the branch of dentistry for children.",
+                            "Do cavities in milk teeth need treatment?" =>
+                                "Usually, yes. A cavity can become painful or infected, and losing a milk tooth too early can affect the space for the adult tooth. The dentist will also check how soon the tooth is due to fall.",
+                            "How much toothpaste should my child use?" =>
+                                "Use a smear the size of a grain of rice until the age of three. From three to six years, use an amount the size of a pea. An adult should help with brushing.",
+                            "Why are my child's teeth turning black or brown?" =>
+                                "It can be decay, a stain from iron drops or food, or an old injury. They can look alike at home, so ask a dentist to check it.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1382,6 +1274,10 @@
 
 
 
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://www.mychildrensteeth.org/resources-for-parents/parent-faq/" target="_blank" rel="noopener">American Academy of Pediatric Dentistry - Parent questions</a>.</p>
+</div>
+
 <!-- Dental Implants SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">
     <div class="container">
@@ -1398,7 +1294,7 @@
                     </div>
                     <div class="rootcanal_sixth_section_text_box">
                         <h3 class="rootcanal_sixth_section_title">
-                            Don't let tooth pain affect your life.<br class="d-none d-md-inline"> Get relief with expert care today!
+                            Is your child due for a dental check-up?<br class="d-none d-md-inline"> Book a visit before a small problem starts to hurt.
                         </h3>
                         <p class="rootcanal_sixth_section_sub">
                             Book your consultation now and smile with confidence.

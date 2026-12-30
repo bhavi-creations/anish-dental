@@ -44,6 +44,11 @@ $services_result = $conn->query("SELECT id, service_name FROM services ORDER BY 
                                 </div>
 
                                 <div class="mb-3">
+                                    <label for="meta_description">Meta description</label>
+                                    <textarea class="form-control" name="meta_description" id="meta_description" rows="3" maxlength="320"></textarea>
+                                </div>
+
+                                <div class="mb-3">
                                     <label class="text-danger">URL Slug (e.g., best-dental-hospital-in-rajahmundry)</label>
                                     <input type="text" class="form-control" name="slug" id="blog_slug" placeholder="custom-url-path" required>
                                     <small class="text-muted">Idi URL lo display avtundi. Spaces badulu hyphens (-) use cheyali.</small>

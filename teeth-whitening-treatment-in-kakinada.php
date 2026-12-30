@@ -1,4 +1,10 @@
-<?php include 'header.php'; ?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Teeth Whitening in Kakinada | Anish Dental";
+$page_description = "Teeth whitening at a dental clinic: which stains it can lighten, what it cannot change, possible sensitivity and how to keep the result.";
+$page_url = "https://anishdental.in/teeth-whitening-treatment-in-kakinada.php";
+include 'header.php';
+?>
 
 <!-- Dental Implants HERO FIRST SECTION -->
 <!-- ==========================================================
@@ -19,24 +25,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            Teeth Whitening
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -49,7 +37,7 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                        Teeth Whitening Treatment
+                        Teeth Whitening in Kakinada
                     </h1>
 
 
@@ -90,7 +78,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                             class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -198,7 +186,7 @@
                         <!-- Main Dental Implant Image -->
                         <img
                             src="./assets/img/teeth-whitening-bg.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Teeth Whitening"
                             class="rootcanal_first_section_img">
 
 
@@ -251,13 +239,12 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                Check-Up Before Whitening
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                Teeth and gums are checked<br> before we start
                             </p>
 
 
@@ -289,6 +276,8 @@
 
 </section>
 
+<?php renderTreatmentPath("Teeth Whitening", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -296,34 +285,6 @@
 <section class="rootcanal_second_section_wrapper">
 
     <div class="container">
-
-        <!-- ==================================================
-             SECTION HEADER
-        =================================================== -->
-        <!-- <div class="rootcanal_second_section_header">
-
-            <div class="rootcanal_second_section_small_title">
-                WHY Teeth Whitening?
-            </div>
-
-            <div class="rootcanal_second_section_header_divider">
-                <span></span>
-                <i></i>
-                <span></span>
-            </div>
-
-            <h2 class="rootcanal_second_section_main_title">
-                Strong Roots for a
-                <span>Confident Smile</span>
-            </h2>
-
-            <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced dental implants for a healthier,
-                natural and lasting smile.
-            </p>
-
-        </div> -->
-
 
         <!-- ==================================================
              FIVE BENEFIT CARDS
@@ -572,6 +533,8 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">Teeth whitening lightens natural teeth with a bleaching gel. It works best on yellow stains from age, food, tea, coffee or tobacco. It is not permanent, and it does not change the colour of crowns, veneers or fillings. A dental check-up is needed first.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     Teeth Whitening Treatment is a cosmetic dental procedure used to lighten the appearance of teeth affected by stains and discoloration. It can help improve the overall brightness of your smile and enhance your confidence. The treatment is planned according to your tooth shade, oral condition, and desired result.
@@ -611,7 +574,7 @@
 
                         <img
                             src="./assets/img/icons/smiling-teeth.png"
-                            alt="Dental Implant"
+                            alt="Teeth Whitening"
                             class="rootcanal_third_section_implant_img">
 
                     </div>
@@ -981,6 +944,12 @@
 
 
 
+<section class="container py-4 treatment-info">
+    <h2>What whitening can and cannot do</h2>
+    <p>Whitening works best on yellow stains from age, tea, coffee and tobacco. Grey or brown marks from inside the tooth are harder to change. White spots can stand out more for a short time.</p>
+    <p>Crowns, veneers and tooth-coloured fillings stay the same shade. If you have them on front teeth, talk about this first so that your teeth do not end up in different colours.</p>
+</section>
+
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
      DENTAL IMPLANTS - FIFTH SECTION
@@ -1044,7 +1013,7 @@
 
                             <img
                                 src="./assets/img/Before-whitening.png"
-                                alt="Before Dental Implants Treatment">
+                                alt="Before Teeth Whitening">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 BEFORE
@@ -1066,7 +1035,7 @@
 
                             <img
                                 src="./assets/img/After-whitening.png"
-                                alt="After Dental Implants Treatment">
+                                alt="After Teeth Whitening">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 AFTER
@@ -1087,7 +1056,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1259,134 +1228,24 @@
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Is Teeth Whitening treatment painful?
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-
-                                No, it is usually comfortable.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long does Teeth Whitening treatment take?
-
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-                                Usually, treatment takes about an hour.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long do Teeth Whitening results last?
-
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Usually, results last several months with proper care.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Can everyone have Teeth Whitening treatment?
-
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                No, a dental check-up is needed first.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "Is Teeth Whitening treatment painful?" =>
+                                "It is usually comfortable. Some people feel short, sharp sensitivity for a day or two.",
+                            "How long does Teeth Whitening treatment take?" =>
+                                "A clinic session often takes about an hour. Some stains need more than one session.",
+                            "How long do Teeth Whitening results last?" =>
+                                "It is not permanent. The result can last from some months to about three years. Tea, coffee, tobacco and coloured foods bring stains back sooner.",
+                            "Can everyone have Teeth Whitening treatment?" =>
+                                "No. It is not advised for children under 18, or during pregnancy and breastfeeding. Cavities and gum problems should be treated first. Crowns, veneers and fillings do not change colour.",
+                            "How much does teeth whitening cost in Kakinada?" =>
+                                "It depends on the method and how many sessions you need. A cleaning may be needed first. We can give you an estimate after a check-up.",
+                            "Is teeth whitening safe for enamel?" =>
+                                "It is considered safe when a dentist checks your teeth first and the gel is used correctly. Using strong products too often can harm the teeth and gums.",
+                            "Is teeth whitening the same as teeth cleaning?" =>
+                                "No. Cleaning removes tartar and surface stains. Whitening changes the shade of the natural tooth. Many people look brighter after cleaning alone.",
+                            "Are whitening strips and home kits a good idea?" =>
+                                "They usually work less well than treatment from a dentist, and the wrong use can hurt your gums. Ask a dentist before you buy one, especially if you have cavities or sensitive teeth.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1404,6 +1263,10 @@
 
 
 
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://www.nhs.uk/tests-and-treatments/teeth-whitening/" target="_blank" rel="noopener">NHS - Teeth whitening</a>.</p>
+</div>
+
 <!-- Dental Implants SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">
     <div class="container">
@@ -1420,7 +1283,7 @@
                     </div>
                     <div class="rootcanal_sixth_section_text_box">
                         <h3 class="rootcanal_sixth_section_title">
-                            Don't let tooth pain affect your life.<br class="d-none d-md-inline"> Get relief with expert care today!
+                            Want to know if whitening will work on your stains?<br class="d-none d-md-inline"> Ask us at a check-up.
                         </h3>
                         <p class="rootcanal_sixth_section_sub">
                             Book your consultation now and smile with confidence.

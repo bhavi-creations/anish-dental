@@ -1,4 +1,9 @@
-<?php include 'header.php'; ?>
+<?php
+$page_title = "Patient Videos | Anish Dental, Kakinada";
+$page_description = "Watch patients talk about their treatment and their visits to Anish Dental at Kokila Junction, Kakinada.";
+$page_url = "https://anishdental.in/happy-smile.php";
+include 'header.php';
+?>
 <section class="gallery-second-section">
     <div class="container">
 
@@ -87,10 +92,10 @@
 
         <!-- Section Heading -->
         <div class="testimonial-heading text-center mb-4">
-            <h3 class="testimonial-title">
+            <h1 class="testimonial-title">
                 Patient Stories –
                 <span class="testimonial-title-accent">In Their Own Words</span>
-            </h3>
+            </h1>
 
             <p class="testimonial-subtitle">
                 Hear directly from our patients about their experience at Anish Dental.

@@ -1,4 +1,10 @@
-<?php include 'header.php'; ?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Dentures in Kakinada | Anish Dental";
+$page_description = "Full and partial dentures for missing teeth. Learn how they are fitted, how long it takes to get used to them and how to look after them.";
+$page_url = "https://anishdental.in/dentures-treatment-in-kakinada.php";
+include 'header.php';
+?>
 
 <!-- Dental Implants HERO FIRST SECTION -->
 <!-- ==========================================================
@@ -19,24 +25,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                          Dentures
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -49,7 +37,7 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                       Dentures Treatment
+                       Dentures in Kakinada
                     </h1>
 
 
@@ -90,7 +78,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                             class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -197,7 +185,7 @@
                         <!-- Main Dental Implant Image -->
                         <img
                             src=".\assets\img\Denture-prosthetics-bg.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Dentures"
                             class="rootcanal_first_section_img">
 
 
@@ -250,13 +238,12 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                Comfortable Fit
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                Measured, tried and adjusted<br> for your mouth
                             </p>
 
 
@@ -288,6 +275,8 @@
 
 </section>
 
+<?php renderTreatmentPath("Dentures", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -302,7 +291,7 @@
         <div class="rootcanal_second_section_header">
 
             <div class="rootcanal_second_section_small_title">
-                WHY Dentures Treatment?
+                WHY DENTURES?
             </div>
 
             <div class="rootcanal_second_section_header_divider">
@@ -312,13 +301,11 @@
             </div>
 
             <h2 class="rootcanal_second_section_main_title">
-                Strong Roots for a
-                <span>Confident Smile</span>
+                Eat, Speak and Smile <span>More Easily</span>
             </h2>
 
             <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced dental implants for a healthier,
-                natural and lasting smile.
+                Dentures replace several missing teeth, or a full set, and can be removed for cleaning.
             </p>
 
         </div>
@@ -575,6 +562,8 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">Dentures are removable false teeth. A full denture replaces all the teeth in one jaw, and a partial denture replaces some of them. Most people need a few weeks to get used to them. They should be cleaned every day and checked regularly.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                    Dentures Treatment focuses on replacing missing teeth and restoring the appearance and function of your smile. Depending on the number of missing teeth and your individual needs, options may include complete dentures, partial dentures, crowns, bridges, and other customized prosthetic solutions. The treatment is planned to provide a comfortable fit, natural appearance, and improved oral function.
@@ -614,7 +603,7 @@
 
                         <img
                             src="./assets/img/denture.gif"
-                            alt="Dental Implant"
+                            alt="Dentures"
                             class="rootcanal_third_section_implant_img">
 
                     </div>
@@ -749,7 +738,7 @@
 
                             <img
                                 src="./assets/img/icons/digital-imaging.png"
-                                alt="Implant Placement">
+                                alt="">
 
                         </div>
 
@@ -1006,6 +995,12 @@
 
 
 
+<section class="container py-4 treatment-info">
+    <h2>Your first few weeks with dentures</h2>
+    <p>Start with soft food cut into small pieces, and chew on both sides. Reading aloud helps if some words sound different. Extra saliva is common in the first days.</p>
+    <p>Come back if the denture rubs or feels loose. Do not file it or use home glue to fix it. Even if you have no natural teeth left, have your gums checked regularly.</p>
+</section>
+
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
      DENTAL IMPLANTS - FIFTH SECTION
@@ -1069,7 +1064,7 @@
 
                             <img
                                 src="./assets/img/Dentures-before.png"
-                                alt="Before Dental Implants Treatment">
+                                alt="Before Dentures">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 BEFORE
@@ -1091,7 +1086,7 @@
 
                             <img
                                 src="./assets/img/Denture-After.png"
-                                alt="After Dental Implants Treatment">
+                                alt="After Dentures">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 AFTER
@@ -1112,7 +1107,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1230,7 +1225,7 @@ Provides a natural-looking smile
 
                             <span>
                               
-Provides a natural-looking smile
+Can be removed for cleaning
                             </span>
 
                         </li>
@@ -1286,134 +1281,24 @@ Provides a natural-looking smile
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                   Are Dentures comfortable to wear?
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                              
-Yes, properly fitted dentures can feel comfortable.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                   How long does Dentures treatment take?
-
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-Usually, treatment takes a few appointments.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                  How long do dentures and prosthetics last?
-
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                              Yes, they can last several years with proper care.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                  How do I care for my dentures and prosthetics?
-
-
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                               Yes, clean them daily and follow your dentist's advice.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "Are Dentures comfortable to wear?" =>
+                                "They feel strange at first, and most people need a few weeks to get used to them. Sore spots can be adjusted, so do not put up with them.",
+                            "How long does Dentures treatment take?" =>
+                                "Usually a few visits over some weeks, for measurements, a trial and the final fitting.",
+                            "How long do dentures and prosthetics last?" =>
+                                "Several years. The gums and bone slowly change shape, so a denture may need relining or replacing when it becomes loose.",
+                            "How do I care for my dentures and prosthetics?" =>
+                                "Take them out at night unless the dentist tells you otherwise. Clean them morning and evening with a soft brush and mild soap, not with hot water or toothpaste.",
+                            "How much do dentures cost in Kakinada?" =>
+                                "The cost depends on whether you need a full or partial denture, the material and whether teeth have to be removed first. We can give you an estimate after a check-up.",
+                            "Are dentures or implants better?" =>
+                                "Dentures cost less and do not need surgery. Implants feel firmer and help to protect the bone. Some people choose a denture that is held in place by a few implants.",
+                            "Can I sleep with my dentures in?" =>
+                                "It is better to take them out at night. This gives your gums rest and lowers the risk of infection. Follow the dentist's advice if you have just had teeth removed.",
+                            "How do I know that my denture needs changing?" =>
+                                "Look for clicking, slipping, sore gums, cracks or trouble chewing. A loose denture can sometimes be relined, so have it checked before you order a new one.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1431,6 +1316,10 @@ Usually, treatment takes a few appointments.
 
 
 
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://www.nhs.uk/tests-and-treatments/dentures/" target="_blank" rel="noopener">NHS - Dentures</a>.</p>
+</div>
+
 <!-- Dental Implants SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">
     <div class="container">
@@ -1447,7 +1336,7 @@ Usually, treatment takes a few appointments.
                     </div>
                     <div class="rootcanal_sixth_section_text_box">
                         <h3 class="rootcanal_sixth_section_title">
-                            Don't let tooth pain affect your life.<br class="d-none d-md-inline"> Get relief with expert care today!
+                            Finding it hard to chew with missing teeth?<br class="d-none d-md-inline"> Talk to us about dentures.
                         </h3>
                         <p class="rootcanal_sixth_section_sub">
                             Book your consultation now and smile with confidence.

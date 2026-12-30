@@ -1,4 +1,10 @@
-<?php include 'header.php'; ?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Dental Bridges in Kakinada | Anish Dental";
+$page_description = "A dental bridge fills the gap left by a missing tooth. See how it is made, how it compares with an implant and how to clean under it.";
+$page_url = "https://anishdental.in/dental-bridge-treatment-in-kakinada.php";
+include 'header.php';
+?>
 
 <!-- Dental Implants HERO FIRST SECTION -->
 <!-- ==========================================================
@@ -19,24 +25,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            Dental Bridge
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -49,7 +37,7 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                        Dental Bridge Treatment
+                        Dental Bridges in Kakinada
                     </h1>
 
 
@@ -90,7 +78,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                             class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -198,7 +186,7 @@
                         <!-- Main Dental Implant Image -->
                         <img
                             src="./assets/img/Dental Veneers (2)/dental-implants-1.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Dental Bridges"
                             class="rootcanal_first_section_img">
 
 
@@ -251,13 +239,12 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                Made to Match
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                Shaped and shaded to suit<br> the teeth beside it
                             </p>
 
 
@@ -289,6 +276,8 @@
 
 </section>
 
+<?php renderTreatmentPath("Dental Bridges", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -296,34 +285,6 @@
 <section class="rootcanal_second_section_wrapper">
 
     <div class="container">
-
-        <!-- ==================================================
-             SECTION HEADER
-        =================================================== -->
-        <!-- <div class="rootcanal_second_section_header">
-
-            <div class="rootcanal_second_section_small_title">
-                WHY DENTAL IMPLANTS?
-            </div>
-
-            <div class="rootcanal_second_section_header_divider">
-                <span></span>
-                <i></i>
-                <span></span>
-            </div>
-
-            <h2 class="rootcanal_second_section_main_title">
-                Strong Roots for a
-                <span>Confident Smile</span>
-            </h2>
-
-            <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced dental implants for a healthier,
-                natural and lasting smile.
-            </p>
-
-        </div> -->
-
 
         <!-- ==================================================
              FIVE BENEFIT CARDS
@@ -570,6 +531,8 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">A dental bridge replaces a missing tooth with a false tooth that is held by the teeth beside the gap. It is fixed, so you do not take it out. A common bridge takes two or more visits and often lasts 5 to 15 years with good care.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     Dental Bridge Treatment focuses on replacing missing teeth and restoring the appearance and function of your smile. Depending on the number of missing teeth and your individual needs, options may include complete dentures, partial dentures, crowns, bridges, and other customized prosthetic solutions. The treatment is planned to provide a comfortable fit, natural appearance, and improved oral function.
@@ -609,7 +572,7 @@
 
                         <img
                             src="./assets/img/icons/dental-bridge-step-4.png"
-                            alt="Dental Implant"
+                            alt="Dental Bridges"
                             class="rootcanal_third_section_implant_img">
 
                     </div>
@@ -971,6 +934,12 @@
 
 
 
+<section class="container py-4 treatment-info">
+    <h2>What to think about before choosing a bridge</h2>
+    <p>A bridge is held by the teeth on both sides of the gap, so those teeth have to be strong. In most cases they are shaped to take crowns. If they are healthy and have never been treated, ask whether an implant is also possible for you.</p>
+    <p>Leaving a gap for a long time can let nearby teeth lean into it. If you lost a tooth recently, it is worth getting advice early, even if you are not ready for treatment.</p>
+</section>
+
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
      DENTAL IMPLANTS - FIFTH SECTION
@@ -1034,7 +1003,7 @@
 
                             <img
                                 src="./assets/img/dental-bridge-before.png"
-                                alt="Before Dental Implants Treatment">
+                                alt="Before Dental Bridges">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 BEFORE
@@ -1056,7 +1025,7 @@
 
                             <img
                                 src="./assets/img/dental-bridge-after.png"
-                                alt="After Dental Implants Treatment">
+                                alt="After Dental Bridges">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 AFTER
@@ -1077,7 +1046,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1248,127 +1217,24 @@
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Is a Dental Bridge comfortable to wear?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                <strong>Yes,</strong> a properly fitted bridge feels comfortable.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long does Dental Bridge treatment take?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                <strong>Usually,</strong> treatment takes two or more visits.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long does a Dental Bridge last?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                <strong>Yes,</strong> it can last many years with proper care.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How do I care for my Dental Bridge?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                <strong>Yes,</strong> brush, floss, and maintain regular dental checkups.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "Is a Dental Bridge comfortable to wear?" =>
+                                "It may feel new for a few days. After that it should feel like your other teeth. If your bite feels high, come back to have it adjusted.",
+                            "How long does Dental Bridge treatment take?" =>
+                                "Most bridges need two or three visits, with some days in between while the bridge is made.",
+                            "How long does a Dental Bridge last?" =>
+                                "Many years, if the supporting teeth stay healthy. Decay under the bridge is a common reason for replacing it.",
+                            "How do I care for my Dental Bridge?" =>
+                                "Brush twice a day and clean under the false tooth with floss made for bridges or a small brush. We will show you how.",
+                            "How much does a dental bridge cost in Kakinada?" =>
+                                "The cost depends on how many teeth are involved and the material, such as metal-ceramic or zirconia. One missing tooth often needs a bridge of three units. We can give you an estimate after a check-up.",
+                            "Which is better, a dental bridge or an implant?" =>
+                                "A bridge is quicker and may suit you if the teeth beside the gap already need crowns. An implant usually lasts longer and leaves those teeth alone, but it takes more time.",
+                            "Can a dental bridge cause bad breath?" =>
+                                "The bridge itself does not, but food and plaque left under it can. If the smell continues even with good cleaning, have the bridge checked for a loose edge or decay.",
+                            "What should I do if my bridge feels loose?" =>
+                                "Do not glue it at home. Keep it safe if it has come off, and see the dentist soon. Some bridges can be fixed back, while others have to be made again.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1386,6 +1252,11 @@
 
 
 
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://my.clevelandclinic.org/health/treatments/10921-dental-bridges" target="_blank" rel="noopener">Cleveland Clinic - Dental bridges</a>.</p>
+    <p>Read more: <a href="https://anishdental.in/fullblog.php?slug=missing-a-tooth-know-your-dental-replacement-options-4">our article on this topic</a>.</p>
+</div>
+
 <!-- Dental Implants SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">
     <div class="container">
@@ -1402,7 +1273,7 @@
                     </div>
                     <div class="rootcanal_sixth_section_text_box">
                         <h3 class="rootcanal_sixth_section_title">
-                            Don't let tooth pain affect your life.<br class="d-none d-md-inline"> Get relief with expert care today!
+                            Have a gap between your teeth?<br class="d-none d-md-inline"> Ask us whether a bridge is right for you.
                         </h3>
                         <p class="rootcanal_sixth_section_sub">
                             Book your consultation now and smile with confidence.

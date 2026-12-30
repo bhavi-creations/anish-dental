@@ -19,8 +19,12 @@
         "07:00 PM - 08:00 PM",
         "08:00 PM - 09:00 PM"
     ];
-    ?>
- <?php include  'header.php'; ?>
+
+$page_title = "Book a Dental Appointment | Anish Dental, Kakinada";
+$page_description = "Choose a date and time and send your appointment request to Anish Dental, Kakinada. You can also call or WhatsApp 73962 56474.";
+$page_url = "https://anishdental.in/appointment.php";
+include 'header.php';
+?>
 
 <!-- ==========================================================
      BOOK APPOINTMENT - FIRST SECTION
@@ -640,7 +644,7 @@
                              <i class="fa-solid fa-phone-volume"></i>
                          </div>
                          <div>
-                             <a href="tel:+918123456789" class="index_fifth_section_cta_phone_num">+91 81234 56789</a>
+                             <a href="tel:+917396256474" class="index_fifth_section_cta_phone_num">+91 73962 56474</a>
                              <div class="index_fifth_section_cta_phone_sub">Call Us Anytime</div>
                          </div>
                      </div>

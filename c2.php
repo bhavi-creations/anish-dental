@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anish Dental Multispeciality Dental Hospital Chatbot</title>
+    <title>Anish Dental Chatbot</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <style>
@@ -147,7 +147,7 @@
 
     <div id="chatbot-window">
         <div id="chat-header">
-            <span>Anish Dental Multispeciality Dental</span>
+            <span>Anish Dental</span>
             <button type="button" style="background:none; border:none; color:white; font-size:1.2rem; cursor:pointer;" onclick="toggleChatbot()">✕</button>
         </div>
         <div id="chat-body"></div>
@@ -159,7 +159,7 @@
 
         // Hospital Contact Information
         const contactNumber = '+91 73962 56474';
-        const hospitalName = 'Anish Dental Multispeciality Dental Hospital';
+        const hospitalName = 'Anish Dental';
 
         // Updated Service Data
         const services = {
@@ -197,7 +197,7 @@
             },
             'TeethWhitening': {
                 name: 'Teeth Whitening',
-                content: 'Professional Teeth Whitening safely brightens discolored or stained teeth, giving you a fresh, radiant, and brilliant smile in just one visit.',
+                content: 'Professional Teeth Whitening safely brightens discolored or stained teeth, giving you a brighter smile. The number of visits depends on the type of stain.',
             },
             'Dentures': {
                 name: 'Dentures',

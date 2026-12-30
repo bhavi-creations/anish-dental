@@ -1,4 +1,10 @@
-<?php include 'header.php'; ?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Oral Surgery in Kakinada | Anish Dental";
+$page_description = "Oral surgery for impacted or badly damaged teeth and other mouth problems. Know what happens before, during and after the procedure.";
+$page_url = "https://anishdental.in/oral-surgery-treatment-in-kakinada.php";
+include 'header.php';
+?>
 
 <!-- Dental Implants HERO FIRST SECTION -->
 <!-- ==========================================================
@@ -19,24 +25,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            Oral Surgery
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -49,7 +37,7 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                        Oral Surgery Treatment
+                        Oral Surgery in Kakinada
                     </h1>
 
 
@@ -90,7 +78,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                             class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -198,7 +186,7 @@
                         <!-- Main Dental Implant Image -->
                         <img
                             src="./assets/img/oral-surgery.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Oral Surgery"
                             class="rootcanal_first_section_img">
 
 
@@ -251,13 +239,12 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                Careful Surgical Planning
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                X-rays and planning<br> before the procedure
                             </p>
 
 
@@ -289,6 +276,8 @@
 
 </section>
 
+<?php renderTreatmentPath("Oral Surgery", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -303,7 +292,7 @@
         <div class="rootcanal_second_section_header">
 
             <div class="rootcanal_second_section_small_title">
-                WHY DENTAL IMPLANTS?
+                WHY ORAL SURGERY?
             </div>
 
             <div class="rootcanal_second_section_header_divider">
@@ -313,13 +302,11 @@
             </div>
 
             <h2 class="rootcanal_second_section_main_title">
-                Strong Roots for a
-                <span>Confident Smile</span>
+                Treat the Problem <span>at Its Source</span>
             </h2>
 
             <p class="rootcanal_second_section_main_desc">
-                Experience the benefits of advanced dental implants for a healthier,
-                natural and lasting smile.
+                Some teeth and infections cannot be treated with a filling or medicine alone.
             </p>
 
         </div>
@@ -570,6 +557,8 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">Oral surgery includes removing teeth that cannot be saved, impacted wisdom teeth and treating some infections in the mouth. The area is numbed first. Most people feel better within a few days, although the gum and bone take longer to heal.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     Oral Surgery Treatment involves surgical procedures used to diagnose and treat conditions affecting the teeth, gums, jaw, and other structures of the mouth. It may be recommended for impacted wisdom teeth, severely damaged teeth, oral infections, cysts, or other conditions requiring surgical care. Treatment is carefully planned to relieve symptoms, protect oral health, and support proper healing.
@@ -609,7 +598,7 @@
 
                         <img
                             src="./assets/img/icons/oral-surgery-step-4.png"
-                            alt="Dental Implant"
+                            alt="Oral Surgery"
                             class="rootcanal_third_section_implant_img">
 
                     </div>
@@ -804,7 +793,7 @@
 
                     <p class="rootcanal_fourth_section_step_desc">
 
-                        The treatment area is prepared carefully with local anesthesia is provided for a comfortable procedure.
+                        The area is cleaned and numbed with local anaesthesia before the procedure.
 
                     </p>
 
@@ -970,6 +959,12 @@
 
 
 
+<section class="container py-4 treatment-info">
+    <h2>Before your procedure</h2>
+    <p>Tell the dentist about every medicine you take, especially blood thinners and diabetes medicine. Do not stop any medicine on your own. Also mention allergies, heart problems and pregnancy.</p>
+    <p>Ask whether you should eat before you come, and arrange for someone to go home with you if the procedure is long. Keep the next day light if you can.</p>
+</section>
+
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
      DENTAL IMPLANTS - FIFTH SECTION
@@ -1033,7 +1028,7 @@
 
                             <img
                                 src="./assets/img/Before-oral-surgery.png"
-                                alt="Before Dental Implants Treatment">
+                                alt="Before Oral Surgery">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 BEFORE
@@ -1055,7 +1050,7 @@
 
                             <img
                                 src="./assets/img/After-oral-surgery.png"
-                                alt="After Dental Implants Treatment">
+                                alt="After Oral Surgery">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 AFTER
@@ -1076,7 +1071,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1246,127 +1241,24 @@
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Is Oral Surgery painful?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                No, local anesthesia helps minimize discomfort.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long does Oral Surgery take?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Usually, it depends on the type of surgery.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    What conditions may require Oral Surgery?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Commonly, impacted teeth, infections, and jaw problems may require surgery.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    What should I expect after surgery?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                Usually, mild swelling and discomfort may occur during healing.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "Is Oral Surgery painful?" =>
+                                "The area is numbed, so you may feel pressure but should not feel sharp pain. Soreness afterwards is usually managed with the medicine the dentist prescribes.",
+                            "How long does Oral Surgery take?" =>
+                                "A simple procedure may take less than an hour. An impacted tooth can take longer. You will be told what to expect after the X-ray.",
+                            "What conditions may require Oral Surgery?" =>
+                                "Common reasons are impacted wisdom teeth, teeth broken below the gum, and some infections or cysts.",
+                            "What should I expect after surgery?" =>
+                                "Some swelling and slight bleeding on the first day are common. Call the clinic if bleeding does not stop, pain increases after two or three days, or you have fever.",
+                            "How much does tooth removal cost in Kakinada?" =>
+                                "A simple removal costs less than a surgical one. The position of the tooth, the shape of the roots and any X-ray needed all make a difference. We can give you an estimate after a check-up.",
+                            "How long does the gum take to heal after a tooth is removed?" =>
+                                "The soft tissue often heals in one to two weeks. The bone under it takes some months. A difficult removal takes longer.",
+                            "What should I avoid after a tooth is removed?" =>
+                                "Do not smoke or use a straw, and do not rinse hard on the first day. Avoid hard, crunchy and very hot food until the area feels better.",
+                            "What is a dry socket?" =>
+                                "It happens when the blood clot in the empty socket is lost too early. The usual sign is strong pain that starts two or three days after the removal. Call the clinic, because it can be treated.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1383,6 +1275,10 @@
 
 
 
+
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://medlineplus.gov/ency/article/007630.htm" target="_blank" rel="noopener">MedlinePlus - Tooth extraction aftercare</a>; <a href="https://my.clevelandclinic.org/health/diseases/17731-dry-socket" target="_blank" rel="noopener">Cleveland Clinic - Dry socket</a>.</p>
+</div>
 
 <!-- Dental Implants SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">

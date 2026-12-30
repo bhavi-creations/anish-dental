@@ -1,4 +1,10 @@
-<?php include 'header.php'; ?>
+<?php
+require_once __DIR__ . '/includes/page_content.php';
+$page_title = "Dental Veneers in Kakinada | Anish Dental";
+$page_description = "Veneers cover the front of teeth that are stained, chipped or uneven. Read about the visits, the care they need and when they are not suitable.";
+$page_url = "https://anishdental.in/dental-veneers-treatment-in-kakinada.php";
+include 'header.php';
+?>
 
 <!-- Dental Implants HERO FIRST SECTION -->
 <!-- ==========================================================
@@ -19,24 +25,6 @@
                 =================================================== -->
                 <div class="col-lg-5 col-12 rootcanal_first_section_left">
 
-                    <!-- Breadcrumb -->
-                    <div class="rootcanal_first_section_breadcrumb">
-
-                        <a href="index.php">Home</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <a href="treatments.php">Treatments</a>
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                        <span class="rootcanal_first_section_active">
-                            Dental Veneers
-                        </span>
-
-                    </div>
-
-
                     <!-- Small Top Gold Decoration -->
                     <div class="rootcanal_first_section_top_decor">
 
@@ -49,7 +37,7 @@
 
                     <!-- Main Title -->
                     <h1 class="rootcanal_first_section_title">
-                        Dental Veneers
+                        Dental Veneers in Kakinada
                     </h1>
 
 
@@ -90,7 +78,7 @@
                         </a>
 
 
-                        <a href="tel:+918123456789"
+                        <a href="tel:+917396256474"
                             class="rootcanal_first_section_btn_secondary">
 
                             <i class="fa-solid fa-phone"></i>
@@ -198,7 +186,7 @@
                         <!-- Main Dental Veneers bg Image -->
                         <img
                             src="./assets/img/Dental-Veneers-111.png"
-                            alt="Dental Implants Treatment Procedure"
+                            alt="Dental Veneers"
                             class="rootcanal_first_section_img">
 
 
@@ -251,13 +239,12 @@
 
 
                             <h5>
-                                Precision Implant Care
+                                Natural Shape and Shade
                             </h5>
 
 
                             <p>
-                                Advanced technology for<br>
-                                safe &amp; precise results
+                                Matched to your face and<br> your other teeth
                             </p>
 
 
@@ -289,6 +276,8 @@
 
 </section>
 
+<?php renderTreatmentPath("Dental Veneers", $page_url); ?>
+
 
 
 <!-- Dental Implants SECOND SECTION (BENEFITS BAR) -->
@@ -303,7 +292,7 @@
         <div class="rootcanal_second_section_header">
 
             <div class="rootcanal_second_section_small_title">
-                WHY Dental Veneers IMPLANTS?
+                WHY DENTAL VENEERS?
             </div>
 
             <div class="rootcanal_second_section_header_divider">
@@ -574,6 +563,8 @@
 
 
                 <!-- Description -->
+                <p class="rootcanal_third_section_desc">A dental veneer is a thin cover fixed to the front of a tooth to improve its colour or shape. It can hide chips, stains and small gaps. For most porcelain veneers, some enamel is removed, so the treatment cannot be undone.</p>
+
                 <p class="rootcanal_third_section_desc">
 
                     Dental Veneers Treatment focuses on improving the appearance of your teeth and smile. Depending on your individual needs, cosmetic dental procedures can help address concerns such as tooth discoloration, chipped or uneven teeth, gaps, worn teeth, and smile alignment. Treatment is planned to achieve a healthy, balanced, and natural-looking smile.
@@ -631,7 +622,7 @@
 
                         <img
                             src="./assets/img/icons/dental-veneer.png"
-                            alt="Dental Implant"
+                            alt="Dental Veneers"
                             class="rootcanal_third_section_implant_img">
 
                     </div>
@@ -677,7 +668,7 @@
             <div class="rootcanal_fourth_section_header">
 
                 <h2 class="rootcanal_fourth_section_title">
-                    THE DENTAL IMPLANTS TREATMENT PROCESS
+                    THE DENTAL VENEERS TREATMENT PROCESS
                 </h2>
 
 
@@ -953,7 +944,7 @@
                     <div class="rootcanal_fourth_section_circle_wrap">
 
                         <span class="rootcanal_fourth_section_badge">
-                            5
+                            6
                         </span>
 
                         <div class="rootcanal_fourth_section_icon">
@@ -993,6 +984,12 @@
 
 
 
+
+<section class="container py-4 treatment-info">
+    <h2>When veneers may not be the first choice</h2>
+    <p>Veneers improve how a tooth looks. They do not treat decay or gum disease, so those have to be dealt with first. If you grind your teeth, that should be discussed too.</p>
+    <p>For light stains, whitening may be enough. For one small chip, tooth-coloured filling material may do the job. Some veneers need enamel to be removed, and enamel does not grow back, so take your time before deciding.</p>
+</section>
 
 <!-- Dental Implants FIFTH SECTION (3-CARD SECTION) -->
 <!-- ==========================================================
@@ -1057,7 +1054,7 @@
 
                             <img
                                 src="./assets/img/Veneers-before.png"
-                                alt="Before Dental Implants Treatment">
+                                alt="Before Dental Veneers">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 BEFORE
@@ -1079,7 +1076,7 @@
 
                             <img
                                 src="./assets/img/Veneers-after.png"
-                                alt="After Dental Implants Treatment">
+                                alt="After Dental Veneers">
 
                             <span class="rootcanal_fifth_section_ba_badge">
                                 AFTER
@@ -1100,7 +1097,7 @@
                         </span>
 
                         <span>
-                            Transformations. Save your smile.
+                            Results are different for each person.
                         </span>
 
                     </div>
@@ -1273,125 +1270,24 @@
 
                     <!-- FAQ LIST -->
                     <div class="rootcanal_fifth_section_faq_list">
-
-
-                        <!-- FAQ 1 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Is Dental Veneers treatment painful?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                strong>No,</strong> the procedure is usually comfortable.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 2 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long does Dental Veneers treatment take?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-                                <strong>Usually,</strong> treatment takes two or more visits.
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 3 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    How long do Dental Veneers last?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                <strong>Yes,</strong> they can last many years with proper care.
-
-                            </div>
-
-                        </div>
-
-
-
-                        <!-- FAQ 4 -->
-                        <div class="rootcanal_fifth_section_faq_item">
-
-                            <button
-                                type="button"
-                                class="faq_question_row"
-                                onclick="toggleFAQ(this)"
-                                aria-expanded="false">
-
-                                <span class="rootcanal_fifth_section_faq_question">
-                                    Which Dental Veneers treatment is right for me?
-                                </span>
-
-                                <span class="rootcanal_fifth_section_faq_plus">
-                                    +
-                                </span>
-
-                            </button>
-
-
-                            <div class="faq_answer">
-
-                                <strong>It depends,</strong> your dentist will recommend the best option.
-
-                            </div>
-
-                        </div>
-
-
+                        <?php renderFaq([
+                            "Is Dental Veneers treatment painful?" =>
+                                "Most people find it comfortable. The tooth may be numbed if some enamel has to be shaped, and it can be sensitive for a few days.",
+                            "How long does Dental Veneers treatment take?" =>
+                                "Usually two or three visits: one to plan and prepare the teeth, and another to fix the veneers.",
+                            "How long do Dental Veneers last?" =>
+                                "Often many years. Biting nails, opening packets with your teeth or grinding at night can chip them.",
+                            "Which Dental Veneers treatment is right for me?" =>
+                                "Porcelain and composite are the two common types. They differ in cost, strength and how much tooth has to be shaped. The dentist will explain both before you decide.",
+                            "How much do dental veneers cost in Kakinada?" =>
+                                "It depends on the material and the number of teeth. Composite usually costs less than porcelain. We can give you an estimate after a check-up.",
+                            "Are veneers permanent?" =>
+                                "No. They can chip, wear or come loose, and will need repair or replacement one day. But if enamel was removed, the tooth will always need some kind of cover.",
+                            "Do veneers get stained?" =>
+                                "Porcelain resists stains well. Composite stains more easily. Tea, coffee and tobacco can also darken the edges over time.",
+                            "Should I choose whitening or veneers?" =>
+                                "Try whitening first if your teeth are healthy and only the colour bothers you. Veneers are more useful when the shape is also a problem, or when stains do not respond to whitening.",
+                        ]); ?>
                     </div>
 
                 </div>
@@ -1409,6 +1305,10 @@
 
 
 
+<div class="container treatment-references">
+    <p class="small">Sources: <a href="https://www.mouthhealthy.org/all-topics-a-z/veneers/" target="_blank" rel="noopener">American Dental Association - Veneers</a>.</p>
+</div>
+
 <!-- Dental Implants SIXTH SECTION (CTA BANNER BAR) -->
 <section class="rootcanal_sixth_section_wrapper">
     <div class="container">
@@ -1425,7 +1325,7 @@
                     </div>
                     <div class="rootcanal_sixth_section_text_box">
                         <h3 class="rootcanal_sixth_section_title">
-                            Don't let tooth pain affect your life.<br class="d-none d-md-inline"> Get relief with expert care today!
+                            Unhappy with a chipped or stained tooth?<br class="d-none d-md-inline"> Come in and see what can be done.
                         </h3>
                         <p class="rootcanal_sixth_section_sub">
                             Book your consultation now and smile with confidence.
