@@ -184,8 +184,8 @@ include 'header.php';
 
 
                         <!-- Main Dental Veneers bg Image -->
-                        <img
-                            src="./assets/img/Dental-Veneers-111.png"
+                        <img fetchpriority="high"
+                            src="./assets/img/Dental-Veneers-111.webp"
                             alt="Dental Veneers"
                             class="rootcanal_first_section_img">
 
@@ -620,8 +620,8 @@ include 'header.php';
 
                         <div class="rootcanal_third_section_implant_circle"></div>
 
-                        <img
-                            src="./assets/img/icons/dental-veneer.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/icons/dental-veneer.webp"
                             alt="Dental Veneers"
                             class="rootcanal_third_section_implant_img">
 
@@ -703,7 +703,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                          <img src="./assets/img/icons/dental-examination.png" alt="" style="width: 50px; height: 50px;">
+                          <img loading="lazy" decoding="async" src="./assets/img/icons/dental-examination.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -752,7 +752,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/Veneers-step-2.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/Veneers-step-2.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -801,7 +801,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/Veneers-step-3.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/Veneers-step-3.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -850,7 +850,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/Veneers-step-4.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/Veneers-step-4.webp" alt="" style="width: 50px; height: 50px;">
 
 
                         </div>
@@ -899,7 +899,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/Veneers-step-5.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/Veneers-step-5.webp" alt="" style="width: 50px; height: 50px;">
 
 
                         </div>
@@ -949,7 +949,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/smiling-teeth.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/smiling-teeth.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -1052,8 +1052,8 @@ include 'header.php';
                         <!-- BEFORE -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/Veneers-before.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Veneers-before.webp"
                                 alt="Before Dental Veneers">
 
                             <span class="rootcanal_fifth_section_ba_badge">
@@ -1074,8 +1074,8 @@ include 'header.php';
                         <!-- AFTER -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/Veneers-after.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Veneers-after.webp"
                                 alt="After Dental Veneers">
 
                             <span class="rootcanal_fifth_section_ba_badge">

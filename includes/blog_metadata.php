@@ -48,3 +48,20 @@ function blogDescription(array $blog): string
     $summary = trim(preg_replace('/\s+/u', ' ', $summary));
     return mb_substr($summary ?: strip_tags($blog['title']), 0, 160);
 }
+
+function blogImageUrl(?string $filename): string
+{
+    $name = basename(str_replace('\\', '/', $filename ?? ''));
+    if (preg_match('/^([a-f0-9]+_[0-9]+)\.png$/i', $name, $matches)) {
+        $optimized = 'assets/img/articles/' . $matches[1] . '.jpg';
+        if (is_file(__DIR__ . '/../' . $optimized)) {
+            return $optimized;
+        }
+    }
+
+    if ($name !== '' && is_file(__DIR__ . '/../admin/uploads/photos/' . $name)) {
+        return 'admin/uploads/photos/' . rawurlencode($name);
+    }
+
+    return 'assets/img/blogs-img.webp';
+}

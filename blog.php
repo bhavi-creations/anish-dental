@@ -41,7 +41,7 @@ include 'header.php';
 <section class="blog-first-section">
     <!-- Background Image Overlay with Soft Gradient -->
     <div class="blog-banner-bg">
-        <img src="./assets/img/blogs-img.png" alt="Dental Health Insights Banner">
+        <img fetchpriority="high" src="./assets/img/blogs-img.webp" alt="Dental Health Insights Banner">
     </div>
 
     <!-- Main Content -->
@@ -96,10 +96,7 @@ include 'header.php';
                     if ($result->num_rows > 0) {
                         while ($row = $result->fetch_assoc()) {
 
-                            // Image path calculation
-                            $image_path = !empty($row['main_image'])
-                                ? "admin/uploads/photos/" . htmlspecialchars($row['main_image'])
-                                : "default_image.png";
+                            $image_path = blogImageUrl($row['main_image']);
 
                             $final_url = "fullblog.php?slug=" . rawurlencode(blogSlug($row));
 
@@ -120,7 +117,7 @@ include 'header.php';
                                     <div>
                                         <div class='blog-img-box'>
                                             <a href='{$final_url}'>
-                                                <img src='{$image_path}' alt='" . htmlspecialchars($row['title']) . "'>
+                                                <img loading='lazy' decoding='async' src='{$image_path}' alt='" . htmlspecialchars($row['title']) . "'>
                                             </a>
                                             <span class='blog-date-badge'>{$formatted_date}</span>
                                         </div>
@@ -185,13 +182,13 @@ include 'header.php';
                     <?php
                     if ($pop_result->num_rows > 0) {
                         while ($pop_row = $pop_result->fetch_assoc()) {
-                            $pop_img = !empty($pop_row['main_image']) ? "admin/uploads/photos/" . htmlspecialchars($pop_row['main_image']) : "default_image.png";
+                            $pop_img = blogImageUrl($pop_row['main_image']);
                             $pop_link = "fullblog.php?slug=" . rawurlencode(blogSlug($pop_row));
                             $pop_date = date("M d, Y", strtotime($pop_row['created_at']));
 
                             echo "
                             <div class='popular-post-item'>
-                                <img src='{$pop_img}' class='popular-post-img' alt='" . htmlspecialchars($pop_row['title']) . "'>
+                                <img loading='lazy' decoding='async' src='{$pop_img}' class='popular-post-img' alt='" . htmlspecialchars($pop_row['title']) . "'>
                                 <div>
                                     <a href='{$pop_link}' class='popular-post-title'>" . htmlspecialchars($pop_row['title']) . "</a>
                                     <div class='popular-post-date'><i class='bi bi-calendar3'></i> {$pop_date}</div>

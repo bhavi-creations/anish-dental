@@ -183,8 +183,8 @@ include 'header.php';
 
 
                         <!-- Main Dental Implant Image -->
-                        <img
-                            src=".\assets\img\Denture-prosthetics-bg.png"
+                        <img fetchpriority="high"
+                            src="./assets/img/Denture-prosthetics-bg.webp"
                             alt="Dentures"
                             class="rootcanal_first_section_img">
 
@@ -601,8 +601,8 @@ include 'header.php';
 
                         <div class="rootcanal_third_section_implant_circle"></div>
 
-                        <img
-                            src="./assets/img/denture.gif"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/denture.webp"
                             alt="Dentures"
                             class="rootcanal_third_section_implant_img">
 
@@ -684,8 +684,8 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/dental-examination.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/dental-examination.webp"
                                 alt="Consultation and Evaluation">
 
                         </div>
@@ -736,8 +736,8 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/digital-imaging.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/digital-imaging.webp"
                                 alt="">
 
                         </div>
@@ -788,8 +788,8 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/Denture-custom-fit.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/Denture-custom-fit.webp"
                                 alt="Healing and Osseointegration">
 
                         </div>
@@ -840,8 +840,8 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/dentures-step-4.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/dentures-step-4.webp"
                                 alt="Abutment Placement">
 
                         </div>
@@ -893,8 +893,8 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/denture.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/denture.webp"
                                 alt="Crown Placement">
 
                         </div>
@@ -946,8 +946,8 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/smiling-teeth.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/smiling-teeth.webp"
                                 alt="Crown Placement">
 
                         </div>
@@ -1062,8 +1062,8 @@ include 'header.php';
                         <!-- BEFORE -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/Dentures-before.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Dentures-before.webp"
                                 alt="Before Dentures">
 
                             <span class="rootcanal_fifth_section_ba_badge">
@@ -1084,8 +1084,8 @@ include 'header.php';
                         <!-- AFTER -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/Denture-After.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Denture-After.webp"
                                 alt="After Dentures">
 
                             <span class="rootcanal_fifth_section_ba_badge">

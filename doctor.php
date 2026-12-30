@@ -182,8 +182,8 @@ include 'header.php';
 
 
                         <!-- Main Dental Doctor Image -->
-                        <img
-                            src="./assets/img/docotr-img.png"
+                        <img fetchpriority="high"
+                            src="./assets/img/docotr-img.webp"
                             alt="Our dentists at Anish Dental"
                             class="rootcanal_first_section_img"
                         >
@@ -325,8 +325,8 @@ include 'header.php';
 
                                 <div class="doctor-img-box">
 
-                                    <img
-                                        src="./assets/img/ai-doctor-img.png"
+                                    <img loading="lazy" decoding="async"
+                                        src="./assets/img/ai-doctor-img.webp"
                                         alt="Dr. Anish Kumar Lagisetti"
                                         class="img-fluid"
                                     >
@@ -637,8 +637,8 @@ include 'header.php';
 
                                 <div class="doctor-img-box">
 
-                                    <img
-                                        src="./assets/img/ai-doctor.png"
+                                    <img loading="lazy" decoding="async"
+                                        src="./assets/img/ai-doctor.webp"
                                         alt="Dr. Puja Devi Lagisetti"
                                         class="img-fluid"
                                     >
@@ -1053,8 +1053,8 @@ function toggleDoctorDetails(button) {
 
                             <div class="virtue-icon-ring">
 
-                                <img
-                                    src="./assets/img/trust.png"
+                                <img loading="lazy" decoding="async"
+                                    src="./assets/img/trust.webp"
                                     alt="Trust"
                                 >
 
@@ -1073,8 +1073,8 @@ function toggleDoctorDetails(button) {
 
                             <div class="virtue-icon-ring">
 
-                                <img
-                                    src="./assets/img/care.png"
+                                <img loading="lazy" decoding="async"
+                                    src="./assets/img/care.webp"
                                     alt="Care"
                                 >
 
@@ -1093,8 +1093,8 @@ function toggleDoctorDetails(button) {
 
                             <div class="virtue-icon-ring">
 
-                                <img
-                                    src="./assets/img/Excellence-1.png"
+                                <img loading="lazy" decoding="async"
+                                    src="./assets/img/Excellence-1.webp"
                                     alt="Excellence"
                                 >
 
@@ -1113,8 +1113,8 @@ function toggleDoctorDetails(button) {
 
                             <div class="virtue-icon-ring">
 
-                                <img
-                                    src="./assets/img/Result-smile.png"
+                                <img loading="lazy" decoding="async"
+                                    src="./assets/img/Result-smile.webp"
                                     alt="Results"
                                 >
 

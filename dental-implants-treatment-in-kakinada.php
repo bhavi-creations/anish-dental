@@ -184,8 +184,8 @@ include 'header.php';?>
 
 
                         <!-- Main Dental Implant Image -->
-                        <img
-                            src="./assets/img/Dental-implants-bg.png"
+                        <img fetchpriority="high"
+                            src="./assets/img/Dental-implants-bg.webp"
                             alt="Dental Implants Treatment Procedure"
                             class="rootcanal_first_section_img"
                         >
@@ -614,8 +614,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_third_section_implant_circle"></div>
 
-                        <img
-                            src="./assets/img/icons/dental_implants1.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/icons/dental_implants1.webp"
                             alt="Dental Implant"
                             class="rootcanal_third_section_implant_img"
                         >
@@ -698,8 +698,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/dental-examination.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/dental-examination.webp"
                                 alt="Consultation and Evaluation"
                             >
 
@@ -752,8 +752,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/implant-step-3.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/implant-step-3.webp"
                                 alt="Implant Placement"
                             >
 
@@ -806,8 +806,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/implant-step-4.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/implant-step-4.webp"
                                 alt="Healing and Osseointegration"
                             >
 
@@ -860,8 +860,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/implant-step-5.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/implant-step-5.webp"
                                 alt="Abutment Placement"
                             >
 
@@ -914,8 +914,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/implant-step-6.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/implant-step-6.webp"
                                 alt="Crown Placement"
                             >
 
@@ -1021,8 +1021,8 @@ include 'header.php';?>
     <!-- BEFORE -->
     <div class="rootcanal_fifth_section_ba_box">
 
-        <img
-            src="./assets/img/Dental-implants-before.png"
+        <img loading="lazy" decoding="async"
+            src="./assets/img/Dental-implants-before.webp"
             alt="Before Dental Implants Treatment"
         >
 
@@ -1036,8 +1036,8 @@ include 'header.php';?>
     <!-- AFTER -->
     <div class="rootcanal_fifth_section_ba_box">
 
-        <img
-            src="./assets/img/After-implants.png"
+        <img loading="lazy" decoding="async"
+            src="./assets/img/After-implants.webp"
             alt="After Dental Implants Treatment"
         >
 

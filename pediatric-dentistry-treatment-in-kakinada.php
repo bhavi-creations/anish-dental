@@ -184,8 +184,8 @@ include 'header.php';
 
 
                         <!-- Main Dental Implant Image -->
-                        <img
-                            src="./assets/img/pediatric.png"
+                        <img fetchpriority="high"
+                            src="./assets/img/pediatric.webp"
                             alt="Children's Dentistry"
                             class="rootcanal_first_section_img">
 
@@ -596,8 +596,8 @@ include 'header.php';
 
                         <div class="rootcanal_third_section_implant_circle"></div>
 
-                        <img
-                            src="./assets/img/icons/child-dentistry.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/icons/child-dentistry.webp"
                             alt="Children's Dentistry"
                             class="rootcanal_third_section_implant_img">
 
@@ -679,7 +679,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                           <img src="./assets/img/icons/pediatric-step-2.png" alt="" style="width: 50px; height: 50px;">
+                           <img loading="lazy" decoding="async" src="./assets/img/icons/pediatric-step-2.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -728,7 +728,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                           <img src="./assets/img/icons/pediatric-step-3.png" alt="" style="width: 50px; height: 50px;">
+                           <img loading="lazy" decoding="async" src="./assets/img/icons/pediatric-step-3.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -776,7 +776,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                           <img src="./assets/img/icons/pediatric-step-4.png" alt="" style="width: 50px; height: 50px;">
+                           <img loading="lazy" decoding="async" src="./assets/img/icons/pediatric-step-4.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -824,7 +824,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                           <img src="./assets/img/icons/pediatric-step-5.png" alt="" style="width: 50px; height: 50px;">
+                           <img loading="lazy" decoding="async" src="./assets/img/icons/pediatric-step-5.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -874,7 +874,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                           <img src="./assets/img/icons/pediatric-step-6.png" alt="" style="width: 50px; height: 50px;">
+                           <img loading="lazy" decoding="async" src="./assets/img/icons/pediatric-step-6.webp" alt="" style="width: 50px; height: 50px;">
                         </div>
 
                     </div>
@@ -919,7 +919,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/pediatric-step-5.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/pediatric-step-5.webp" alt="" style="width: 50px; height: 50px;">
                         </div>
 
                     </div>
@@ -1021,8 +1021,8 @@ include 'header.php';
                         <!-- BEFORE -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/Before-pediatric.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Before-pediatric.webp"
                                 alt="Before Children's Dentistry">
 
                             <span class="rootcanal_fifth_section_ba_badge">
@@ -1043,8 +1043,8 @@ include 'header.php';
                         <!-- AFTER -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/After-pediatric.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/After-pediatric.webp"
                                 alt="After Children's Dentistry">
 
                             <span class="rootcanal_fifth_section_ba_badge">

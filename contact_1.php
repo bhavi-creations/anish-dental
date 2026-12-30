@@ -149,8 +149,8 @@
                 <div class="contactus_first_section_img_container">
 
                     <!-- CLINIC IMAGE -->
-                    <img
-                        src="./assets/img/g5.png"
+                    <img fetchpriority="high"
+                        src="./assets/img/g5.webp"
                         alt="Anish Dental"
                         class="contactus_first_section_main_img"
                     >
@@ -165,7 +165,7 @@
                     <div class="contactus_first_section_brand">
 
                         <img
-                            src="./assets/img/Anish Logo 1224 X 260@3x.png"
+                            src="./assets/img/Anish Logo 1224 X 260@3x.webp"
                             alt="Anish Dental"
                             class="contactus_first_section_brand_logo_img"
                         >
@@ -287,7 +287,7 @@
                         <div class="info-icon-box">
                             <!-- <i class="bi bi-geo-alt-fill"></i> -->
                             <!-- <i class="bi bi-geo-alt"></i> -->
-                            <img src="./assets/img/location.png" alt="" class="img-fluid" style="width: 30px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/location.png" alt="" class="img-fluid" style="width: 30px;">
                         </div>
                         <div class="info-content">
                             <h6>Our Location</h6>
@@ -299,7 +299,7 @@
                     <div class="contact-info-item">
                         <div class="info-icon-box">
                             <!-- <i class="bi bi-telephone-fill"></i> -->
-                            <img src="./assets/img//call.png" alt="" class="img-fluid" style="width: 30px;">
+                            <img loading="lazy" decoding="async" src="./assets/img//call.png" alt="" class="img-fluid" style="width: 30px;">
                         </div>
                         <div class="info-content">
                             <h6>Call Us</h6>
@@ -311,7 +311,7 @@
                     <div class="contact-info-item">
                         <div class="info-icon-box">
                             <!-- <i class="bi bi-envelope-fill"></i> -->
-                            <img src="./assets/img/email.png" alt="" class="img-fluid" style="width: 30px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/email.png" alt="" class="img-fluid" style="width: 30px;">
 
                         </div>
                         <div class="info-content">
@@ -324,7 +324,7 @@
                     <div class="contact-info-item">
                         <div class="info-icon-box">
                             <!-- <i class="bi bi-clock-fill"></i> -->
-                            <img src="./assets/img/working-hours.png" alt="" class="img-fluid" style="width: 30px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/working-hours.png" alt="" class="img-fluid" style="width: 30px;">
 
                         </div>
                         <div class="info-content">
@@ -338,7 +338,7 @@
                         <div class="info-icon-box">
                             <!-- <i class="bi bi-whatsapp"></i> -->
 
-                            <img src="./assets/img/whatsapp.png" alt="" class="img-fluid" style="width: 30px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/whatsapp.png" alt="" class="img-fluid" style="width: 30px;">
                         </div>
                         <div class="info-content">
                             <h6>WhatsApp</h6>
@@ -454,21 +454,21 @@
                         <div class="facility-item">
                             <div class="facility-icon">
                                 <!-- <i class="bi bi-p-square"></i> -->
-                                <img src="./assets/img/parking-area.png" alt="" style="width: 25px;">
+                                <img loading="lazy" decoding="async" src="./assets/img/parking-area.png" alt="" style="width: 25px;">
                             </div>
                             <span>Ample Parking</span>
                         </div>
                         <div class="facility-item">
                             <div class="facility-icon">
                                 <!-- <i class="bi bi-person-wheelchair"></i> -->
-                                <img src="./assets/img/disabled.png" alt="" style="width: 30px;">
+                                <img loading="lazy" decoding="async" src="./assets/img/disabled.png" alt="" style="width: 30px;">
                             </div>
                             <span>Wheelchair Accessible</span>
                         </div>
                         <div class="facility-item">
                             <div class="facility-icon">
                                 <!-- <i class="bi bi-shield-check"></i> -->
-                                <img src="./assets/img/protection.png" alt="" style="width: 30px;">
+                                <img loading="lazy" decoding="async" src="./assets/img/protection.png" alt="" style="width: 30px;">
                             </div>
                             <span>Hygienic &amp; Comfortable</span>
                         </div>

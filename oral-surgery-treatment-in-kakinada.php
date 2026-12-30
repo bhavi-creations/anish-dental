@@ -184,8 +184,8 @@ include 'header.php';
 
 
                         <!-- Main Dental Implant Image -->
-                        <img
-                            src="./assets/img/oral-surgery.png"
+                        <img fetchpriority="high"
+                            src="./assets/img/oral-surgery.webp"
                             alt="Oral Surgery"
                             class="rootcanal_first_section_img">
 
@@ -596,8 +596,8 @@ include 'header.php';
 
                         <div class="rootcanal_third_section_implant_circle"></div>
 
-                        <img
-                            src="./assets/img/icons/oral-surgery-step-4.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/icons/oral-surgery-step-4.webp"
                             alt="Oral Surgery"
                             class="rootcanal_third_section_implant_img">
 
@@ -679,7 +679,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/dental-examination.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/dental-examination.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -728,7 +728,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                             <img src="./assets/img/icons/pediatric-step-2.png" alt="" style="width: 50px; height: 50px;">
+                             <img loading="lazy" decoding="async" src="./assets/img/icons/pediatric-step-2.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -776,7 +776,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/painless_treatment-01.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/painless_treatment-01.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -825,7 +825,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/oral-surgery-step-4.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/oral-surgery-step-4.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -873,7 +873,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                             <img src="./assets/img/icons/oral-surgery-step-5.png" alt="" style="width: 50px; height: 50px;">
+                             <img loading="lazy" decoding="async" src="./assets/img/icons/oral-surgery-step-5.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -925,7 +925,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/oral-surgery-step-6.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/oral-surgery-step-6.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -1026,8 +1026,8 @@ include 'header.php';
                         <!-- BEFORE -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/Before-oral-surgery.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Before-oral-surgery.webp"
                                 alt="Before Oral Surgery">
 
                             <span class="rootcanal_fifth_section_ba_badge">
@@ -1048,8 +1048,8 @@ include 'header.php';
                         <!-- AFTER -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/After-oral-surgery.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/After-oral-surgery.webp"
                                 alt="After Oral Surgery">
 
                             <span class="rootcanal_fifth_section_ba_badge">

@@ -26,7 +26,7 @@
 
      <!-- Background Image Overlay with Soft Gradient -->
      <div class="blog-banner-bg">
-         <img src="./assets/img/appointment-page.png" alt="Dental Health Insights Banner">
+         <img fetchpriority="high" src="./assets/img/appointment-page.webp" alt="Dental Health Insights Banner">
      </div>
 
      <!-- Main Content -->
@@ -82,7 +82,7 @@
                      <div class="contact-info-item">
                          <div class="info-icon-box">
 
-                             <img src="./assets/img/location.png" alt="" class="img-fluid" style="width: 30px;">
+                             <img loading="lazy" decoding="async" src="./assets/img/location.png" alt="" class="img-fluid" style="width: 30px;">
                          </div>
                          <div class="info-content">
                              <h6>Our Location</h6>
@@ -94,7 +94,7 @@
                      <div class="contact-info-item">
                          <div class="info-icon-box">
 
-                             <img src="./assets/img/call.png" alt="" class="img-fluid" style="width: 30px;">
+                             <img loading="lazy" decoding="async" src="./assets/img/call.png" alt="" class="img-fluid" style="width: 30px;">
                          </div>
                          <div class="info-content">
                              <h6>Call Us</h6>
@@ -106,7 +106,7 @@
                      <div class="contact-info-item">
                          <div class="info-icon-box">
 
-                             <img src="./assets/img/whatsapp.png" alt="" class="img-fluid" style="width: 30px;">
+                             <img loading="lazy" decoding="async" src="./assets/img/whatsapp.png" alt="" class="img-fluid" style="width: 30px;">
                          </div>
                          <div class="info-content">
                              <h6>WhatsApp Us</h6>
@@ -118,7 +118,7 @@
                      <div class="contact-info-item">
                          <div class="info-icon-box">
 
-                             <img src="./assets/img/email.png" alt="" class="img-fluid" style="width: 30px;">
+                             <img loading="lazy" decoding="async" src="./assets/img/email.png" alt="" class="img-fluid" style="width: 30px;">
                          </div>
                          <div class="info-content">
                              <h6>Email Us</h6>
@@ -130,7 +130,7 @@
                      <div class="contact-info-item mb-4">
                          <div class="info-icon-box">
 
-                             <img src="./assets/img/working-hours.png" alt="" class="img-fluid" style="width: 30px;">
+                             <img loading="lazy" decoding="async" src="./assets/img/working-hours.png" alt="" class="img-fluid" style="width: 30px;">
                          </div>
                          <div class="info-content">
                              <h6>Working Hours</h6>

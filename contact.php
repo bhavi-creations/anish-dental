@@ -156,8 +156,8 @@ include 'header.php';
                 <div class="contactus_first_section_img_container">
 
                     <!-- CLINIC IMAGE -->
-                    <img
-                        src="./assets/img/g5.png"
+                    <img fetchpriority="high"
+                        src="./assets/img/g5.webp"
                         alt="Anish Dental"
                         class="contactus_first_section_main_img">
 
@@ -172,7 +172,7 @@ include 'header.php';
 
                         <!-- Original Logo Source -->
                         <img
-                            src="./assets/img/Anish Logo 1224 X 260@3x.png"
+                            src="./assets/img/Anish Logo 1224 X 260@3x.webp"
                             alt="Anish Dental"
                             id="contactusLogoSource"
                             class="contactus_first_section_brand_logo_source">

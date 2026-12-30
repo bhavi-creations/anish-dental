@@ -179,8 +179,8 @@ include 'header.php';?>
 
 
                         <!-- Main Dental Implant Image -->
-                        <img
-                            src="./assets/img/Periodontal-care-bg.png"
+                        <img fetchpriority="high"
+                            src="./assets/img/Periodontal-care-bg.webp"
                             alt="Gum Treatment"
                             class="rootcanal_first_section_img">
 
@@ -591,8 +591,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_third_section_implant_circle"></div>
 
-                        <img
-                            src="./assets/img/periodontal-care.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/periodontal-care.webp"
                             alt="Gum Treatment"
                             class="rootcanal_third_section_implant_img"
                         >
@@ -675,7 +675,7 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/dental-examination.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/dental-examination.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -724,7 +724,7 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/pediatric-step-2.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/pediatric-step-2.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -773,7 +773,7 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/cleaning-teeth-img.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/cleaning-teeth-img.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -822,7 +822,7 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/painless_treatment-01.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/painless_treatment-01.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -871,7 +871,7 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/periodontal-step-5.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/periodontal-step-5.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -919,7 +919,7 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/pediatric-step-3.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/pediatric-step-3.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -951,7 +951,7 @@ include 'header.php';?>
 </section>
 
 <!-- <div class="icons_image-service d-none d-md-block ">
-        <img src="./assets/img/periodontal-care.png" alt="" class="img-fluid">
+        <img src="./assets/img/periodontal-care.webp" alt="" class="img-fluid">
 
     </div> -->
 
@@ -1020,8 +1020,8 @@ include 'header.php';?>
                         <!-- BEFORE -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/Before-periodontal.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Before-periodontal.webp"
                                 alt="Before Gum Treatment"
                             >
 
@@ -1043,8 +1043,8 @@ include 'header.php';?>
                         <!-- AFTER -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/After-periodontal.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/After-periodontal.webp"
                                 alt="After Gum Treatment"
                             >
 

@@ -184,8 +184,8 @@ include 'header.php';
 
 
                         <!-- Main Dental Implant Image -->
-                        <img
-                            src="./assets/img/Root-canal-bg.png"
+                        <img fetchpriority="high"
+                            src="./assets/img/Root-canal-bg.webp"
                             alt="Root Canal Treatment"
                             class="rootcanal_first_section_img">
 
@@ -597,8 +597,8 @@ include 'header.php';
 
                         <div class="rootcanal_third_section_implant_circle"></div>
 
-                        <img
-                            src="./assets/img/icons/root-canal.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/icons/root-canal.webp"
                             alt="Root Canal Treatment"
                             class="rootcanal_third_section_implant_img">
 
@@ -680,7 +680,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                           <img src="./assets/img/icons/dental-examination.png" alt="" style="width: 50px; height: 50px;">
+                           <img loading="lazy" decoding="async" src="./assets/img/icons/dental-examination.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -730,7 +730,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/root-canal.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/root-canal.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -779,7 +779,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                             <img src="./assets/img/icons/root-canal-step-3.png" alt="" style="width: 50px; height: 50px;">
+                             <img loading="lazy" decoding="async" src="./assets/img/icons/root-canal-step-3.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -828,7 +828,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                           <img src="./assets/img/icons/root-canal-step-4.png" alt="" style="width: 50px; height: 50px;">
+                           <img loading="lazy" decoding="async" src="./assets/img/icons/root-canal-step-4.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -877,7 +877,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/root-canal-step-5.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/root-canal-step-5.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -925,7 +925,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/step-5.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/step-5.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -1033,8 +1033,8 @@ include 'header.php';
                         <!-- BEFORE -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src=".\assets\img\root-canal-before.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/root-canal-before.webp"
                                 alt="Before Root Canal Treatment">
 
                             <span class="rootcanal_fifth_section_ba_badge">
@@ -1055,8 +1055,8 @@ include 'header.php';
                         <!-- AFTER -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src=".\assets\img\root-canal-after.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/root-canal-after.webp"
                                 alt="After Root Canal Treatment">
 
                             <span class="rootcanal_fifth_section_ba_badge">

@@ -10,6 +10,9 @@ $analytics_id = getenv('ANISH_GA4_ID') ?: '';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php if (!empty($preload_image)): ?>
+    <link rel="preload" as="image" href="<?= htmlspecialchars($preload_image) ?>" type="image/webp" fetchpriority="high">
+    <?php endif; ?>
     <title><?= htmlspecialchars($page_title) ?></title>
     <?php if (isset($page_base)): ?>
     <base href="<?= htmlspecialchars($page_base) ?>">
@@ -23,6 +26,9 @@ $analytics_id = getenv('ANISH_GA4_ID') ?: '';
     <meta property="og:url" content="<?= htmlspecialchars($page_url) ?>">
     <?php if (is_file(__DIR__ . '/assets/img/share-image.jpg')): ?>
     <meta property="og:image" content="https://anishdental.in/assets/img/share-image.jpg">
+    <meta property="og:image:width" content="900">
+    <meta property="og:image:height" content="500">
+    <meta property="og:image:alt" content="Treatment room at Anish Dental, Kakinada">
     <?php endif; ?>
     <link rel="stylesheet" href="./assets/style.css">
 
@@ -192,13 +198,13 @@ $analytics_id = getenv('ANISH_GA4_ID') ?: '';
         <!-- Brand Logo & Title
         <a class="brand-logo-container" href="#">
             <div class="d-flex align-items-center logo-section">
-                <img src="./assets/img/Anish Logo 1224 X 260@3x.png" alt="logo" height="48">
+                <img src="./assets/img/Anish Logo 1224 X 260@3x.webp" alt="logo" height="48">
             </div>
         </a> -->
         <div class="anish_reusable_logo anish_reusable_logo_header">
 
         <img
-            src="./assets/img/Anish Logo 1224 X 260@3x.png"
+            src="./assets/img/Anish Logo 1224 X 260@3x.webp"
             alt="Anish Dental"
             class="anish_reusable_logo_source"
         >

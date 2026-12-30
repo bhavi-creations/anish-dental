@@ -31,31 +31,31 @@ include 'header.php';
             <!-- Row 4 (Happy Smiles Category) -->
             <div class="col-lg-2-4 col-md-4 col-sm-6 gallery-item" data-category="smiles">
                 <div class="gallery-card">
-                    <img src="./assets/img/gallery-img-1.png" alt="Happy Kid Patient">
+                    <img fetchpriority="high" src="./assets/img/gallery-img-1.webp" alt="Happy Kid Patient">
                 </div>
             </div>
 
             <div class="col-lg-2-4 col-md-4 col-sm-6 gallery-item" data-category="smiles">
                 <div class="gallery-card">
-                    <img src="./assets/img/gallery-img-2.png" alt="Happy Lady Patient">
+                    <img loading="lazy" decoding="async" src="./assets/img/gallery-img-2.webp" alt="Happy Lady Patient">
                 </div>
             </div>
 
             <div class="col-lg-2-4 col-md-4 col-sm-6 gallery-item" data-category="smiles">
                 <div class="gallery-card">
-                    <img src="./assets/img/gallery-img-3.png" alt="Happy Senior Patient">
+                    <img loading="lazy" decoding="async" src="./assets/img/gallery-img-3.webp" alt="Happy Senior Patient">
                 </div>
             </div>
 
             <div class="col-lg-2-4 col-md-4 col-sm-6 gallery-item" data-category="smiles">
                 <div class="gallery-card">
-                    <img src="./assets/img/gallery-img-4.png" alt="Happy Young Patient">
+                    <img loading="lazy" decoding="async" src="./assets/img/gallery-img-4.webp" alt="Happy Young Patient">
                 </div>
             </div>
 
             <div class="col-lg-2-4 col-md-4 col-sm-6 gallery-item" data-category="smiles">
                 <div class="gallery-card">
-                    <img src="./assets/img/gallery-img-5.png" alt="Happy Patient Smile">
+                    <img loading="lazy" decoding="async" src="./assets/img/gallery-img-5.webp" alt="Happy Patient Smile">
                 </div>
             </div>
             <div class="col-lg-2-4 col-md-4 col-sm-6 gallery-item" data-category="smiles">
@@ -110,14 +110,9 @@ include 'header.php';
                 <div class="testimonial-card">
 
                     <div class="testimonial-video-wrapper">
-                        <video
-                            class="testimonial-video"
-                            autoplay
-                            muted
-                            loop
-                            controls
-                            playsinline>
-                            <source src="./assets/img/testimonial-1.mp4" type="video/mp4">
+                        <video class="testimonial-video" controls playsinline preload="none"
+                            poster="./assets/img/testimonial-1-poster.webp">
+                            <source src="./assets/img/testimonial-1-optimized.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>
                     </div>
@@ -130,14 +125,9 @@ include 'header.php';
                 <div class="testimonial-card">
 
                     <div class="testimonial-video-wrapper">
-                        <video
-                            class="testimonial-video"
-                            autoplay
-                            muted
-                            loop
-                            controls
-                            playsinline>
-                            <source src="./assets/img/testimonial-2.mp4" type="video/mp4">
+                        <video class="testimonial-video" controls playsinline preload="none"
+                            poster="./assets/img/testimonial-2-poster.webp">
+                            <source src="./assets/img/testimonial-2-optimized.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>
                     </div>
@@ -150,13 +140,8 @@ include 'header.php';
                 <div class="testimonial-card">
 
                     <div class="testimonial-video-wrapper">
-                        <video
-                            class="testimonial-video"
-                            autoplay
-                            muted
-                            loop
-                            controls
-                            playsinline>
+                        <video class="testimonial-video" controls playsinline preload="none"
+                            poster="./assets/img/testimonial-3-poster.webp">
                             <source src="./assets/img/testimonial-3.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>

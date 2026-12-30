@@ -97,8 +97,8 @@ include 'header.php';
                 <div class="contactus_first_section_img_container">
 
                     <!-- CLINIC IMAGE -->
-                    <img
-                        src="./assets/img/g1.png"
+                    <img fetchpriority="high"
+                        src="./assets/img/g1.webp"
                         alt="Anish Dental"
                         class="contactus_first_section_main_img">
 
@@ -112,7 +112,7 @@ include 'header.php';
                     <!-- <div class="contactus_first_section_brand">
 
                         <img
-                            src="./assets/img/Anish Logo 1224 X 260@3x.png"
+                            src="./assets/img/Anish Logo 1224 X 260@3x.webp"
                             alt="Anish Dental"
                             class="contactus_first_section_brand_logo_img"
                         >
@@ -277,8 +277,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/Dental-implants-bg.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Dental-implants-bg.webp"
                                 class="card-img-top img-fluid"
                                 alt="Dental Implants">
 
@@ -286,7 +286,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-tooth"></i> -->
-                            <img src="./assets/img/icons/dental_implants1.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/dental_implants1.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
 
                         </div>
 
@@ -327,8 +327,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/aligners.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/aligners.webp"
                                 class="card-img-top img-fluid"
                                 alt="Aligners">
 
@@ -336,7 +336,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-teeth"></i> -->
-                            <img src="./assets/img/icons/aligners-icon.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/aligners-icon.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
                         </div>
 
                         <div class="card-body p-0 d-flex flex-column justify-content-between">
@@ -376,8 +376,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/Dental-Veneers-111.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Dental-Veneers-111.webp"
                                 class="card-img-top img-fluid"
                                 alt="Dental Veneers">
 
@@ -385,7 +385,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-tooth"></i> -->
-                            <img src="./assets/img/icons/dental-veneer.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/dental-veneer.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
 
                         </div>
 
@@ -425,8 +425,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/root-canal.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/root-canal.webp"
                                 class="card-img-top img-fluid"
                                 alt="Root Canal Treatment">
 
@@ -434,7 +434,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-tooth"></i> -->
-                            <img src="./assets/img/icons/root-canal.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/root-canal.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
 
                         </div>
 
@@ -475,8 +475,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/Dental Veneers (2)/dental-implants-2.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Dental Veneers (2)/dental-implants-2.webp"
                                 class="card-img-top img-fluid"
                                 alt="Dental Bridge">
 
@@ -484,7 +484,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-teeth"></i> -->
-                            <img src="./assets/img/icons/dental-bridge.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/dental-bridge.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
                         </div>
 
                         <div class="card-body p-0 d-flex flex-column justify-content-between">
@@ -523,8 +523,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/Pediatric-dentistry.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Pediatric-dentistry.webp"
                                 class="card-img-top img-fluid"
                                 alt="Pediatric Dentistry">
 
@@ -532,7 +532,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-child-reaching"></i> -->
-                            <img src="./assets/img/baby.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/baby.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
 
                         </div>
 
@@ -572,8 +572,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/Periodontal-care-1.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Periodontal-care-1.webp"
                                 class="card-img-top img-fluid"
                                 alt="Periodontal Care">
 
@@ -581,7 +581,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-tooth"></i> -->
-                            <img src="./assets/img/periodontal-care.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/periodontal-care.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
 
                         </div>
 
@@ -621,8 +621,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/Oral-surgery-1.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Oral-surgery-1.webp"
                                 class="card-img-top img-fluid"
                                 alt="Oral Surgery">
 
@@ -630,7 +630,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-user-doctor"></i> -->
-                            <img src="./assets/img/icons/oral-surgery-step-4.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/oral-surgery-step-4.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
 
                         </div>
 
@@ -671,8 +671,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/Teeth-whitening.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Teeth-whitening.webp"
                                 class="card-img-top img-fluid"
                                 alt="Teeth Whitening">
 
@@ -680,7 +680,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-wand-magic-sparkles"></i> -->
-                            <img src="./assets/img/smiling-teeth.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/smiling-teeth.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
 
                         </div>
 
@@ -720,8 +720,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/Dentures.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Dentures.webp"
                                 class="card-img-top img-fluid"
                                 alt="Dentures">
 
@@ -729,7 +729,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-teeth-open"></i> -->
-                            <img src="./assets/img/icons/denture.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/denture.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
                         </div>
 
                         <div class="card-body p-0 d-flex flex-column justify-content-between">
@@ -768,8 +768,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/general-surgery.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/general-surgery.webp"
                                 class="card-img-top img-fluid"
                                 alt="General Dentistry">
 
@@ -777,7 +777,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-tooth"></i> -->
-                            <img src="./assets/img/icons/general-dentistry-step-2.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/general-dentistry-step-2.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
 
                         </div>
 
@@ -817,8 +817,8 @@ include 'header.php';
 
                         <div class="card-img-wrapper">
 
-                            <img
-                                src="./assets/img/wisdom-teeth.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/wisdom-teeth.webp"
                                 class="card-img-top img-fluid"
                                 alt="Wisdom Teeth">
 
@@ -826,7 +826,7 @@ include 'header.php';
 
                         <div class="card-icon-badge">
                             <!-- <i class="fa-solid fa-tooth"></i> -->
-                            <img src="./assets/img/icons/wisdom-tooth.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/wisdom-tooth.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
                         </div>
 
                         <div class="card-body p-0 d-flex flex-column justify-content-between">
@@ -916,7 +916,7 @@ include 'header.php';
                     <div>
                         <div class="treatments_secound_section_icon_box">
                             <i class="fa-solid fa-dharmachakra treatments_secound_section_icon"></i>
-                            <img src="./assets/img/icons/dentalimplants_new.png" alt="" style="width: 40px; height: 40px;">
+                            <img src="./assets/img/icons/dentalimplants_new.webp" alt="" style="width: 40px; height: 40px;">
                         </div>
                         <h3 class="treatments_secound_section_card_title">Dental Implants</h3>
                         <p class="treatments_secound_section_card_desc">
@@ -936,7 +936,7 @@ include 'header.php';
                     <div>
                         <div class="treatments_secound_section_icon_box">
                             <i class="fa-solid fa-teeth-open treatments_secound_section_icon"></i>
-                            <img src="./assets/img/icons/aligners-icon.png" alt="" style="width: 50px; height: 50px;">
+                            <img src="./assets/img/icons/aligners-icon.webp" alt="" style="width: 50px; height: 50px;">
                         </div>
                         <h3 class="treatments_secound_section_card_title">Aligners</h3>
                         <p class="treatments_secound_section_card_desc">
@@ -955,7 +955,7 @@ include 'header.php';
                     <div>
                         <div class="treatments_secound_section_icon_box">
                             <i class="fa-solid fa-sparkles treatments_secound_section_icon"></i>
-                            <img src="./assets/img/icons/dental-veneer.png" alt="" style="width:50px; height:auto;">
+                            <img src="./assets/img/icons/dental-veneer.webp" alt="" style="width:50px; height:auto;">
                         </div>
                         <h3 class="treatments_secound_section_card_title">Dental Veneers</h3>
                         <p class="treatments_secound_section_card_desc">
@@ -974,7 +974,7 @@ include 'header.php';
                     <div>
                         <div class="treatments_secound_section_icon_box">
                             <i class="fa-solid fa-kit-medical treatments_secound_section_icon"></i>
-                            <img src="./assets/img/icons/root-canal.png" alt="" style="width: 50px; height: 50px;">
+                            <img src="./assets/img/icons/root-canal.webp" alt="" style="width: 50px; height: 50px;">
                         </div>
                         <h3 class="treatments_secound_section_card_title">Root Canal Treatment</h3>
                         <p class="treatments_secound_section_card_desc">
@@ -993,7 +993,7 @@ include 'header.php';
                     <div>
                         <div class="treatments_secound_section_icon_box">
                             <i class="fa-solid fa-sparkles treatments_secound_section_icon"></i>
-                            <img src="./assets/img/icons/dental-bridge-step-4.png" alt="" style="width:50px; height:auto;">
+                            <img src="./assets/img/icons/dental-bridge-step-4.webp" alt="" style="width:50px; height:auto;">
                         </div>
                         <h3 class="treatments_secound_section_card_title">Dental Bridge</h3>
                         <p class="treatments_secound_section_card_desc">
@@ -1030,7 +1030,7 @@ include 'header.php';
                     <div>
                         <div class="treatments_secound_section_icon_box">
                             <i class="fa-solid fa-shield-halved treatments_secound_section_icon"></i>
-                            <img src="./assets/img/periodontal-care.png" alt="" style="width: 50px; height: auto;">
+                            <img src="./assets/img/periodontal-care.webp" alt="" style="width: 50px; height: auto;">
 
                         </div>
                         <h3 class="treatments_secound_section_card_title">Periodontal Care</h3>
@@ -1050,7 +1050,7 @@ include 'header.php';
                     <div>
                         <div class="treatments_secound_section_icon_box">
                             <i class="fa-solid fa-user-doctor treatments_secound_section_icon"></i>
-                            <img src="./assets/img/dental-surgery.png" alt="" style="width: 50px; height: auto;">
+                            <img src="./assets/img/dental-surgery.webp" alt="" style="width: 50px; height: auto;">
                         </div>
                         <h3 class="treatments_secound_section_card_title">Oral Surgery</h3>
                         <p class="treatments_secound_section_card_desc">
@@ -1088,7 +1088,7 @@ include 'header.php';
                     <div>
                         <div class="treatments_secound_section_icon_box">
                             <i class="fa-solid fa-teeth treatments_secound_section_icon"></i>
-                            <img src="./assets/img/icons/denture.png" alt="" style="width: 50px; height: 50px;">
+                            <img src="./assets/img/icons/denture.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
                         <h3 class="treatments_secound_section_card_title">Dentures</h3>
@@ -1127,7 +1127,7 @@ include 'header.php';
                     <div>
                         <div class="treatments_secound_section_icon_box">
                             <i class="fa-solid fa-wand-magic-sparkles treatments_secound_section_icon"></i>
-                            <img src="./assets/img/icons/wisdom-tooth.png" alt="" style="width: 50px; height: 50px;">
+                            <img src="./assets/img/icons/wisdom-tooth.webp" alt="" style="width: 50px; height: 50px;">
                         </div>
                         <h3 class="treatments_secound_section_card_title">Wisdom teeth</h3>
                         <p class="treatments_secound_section_card_desc">
@@ -1378,7 +1378,7 @@ include 'header.php';
 
 
 <div class="img-icon-4 d-none d-md-block mt-3">
-    <img src="./assets/img/dental-surgery.png" alt="" class="img-fluid">
+    <img loading="lazy" decoding="async" src="./assets/img/dental-surgery.webp" alt="" class="img-fluid">
 
 </div>
 
@@ -1437,8 +1437,8 @@ include 'header.php';
 
                 <div class="treatments_fourth_section_img_container">
 
-                    <img
-                        src="./assets/img/g6.png"
+                    <img loading="lazy" decoding="async"
+                        src="./assets/img/g6.webp"
                         alt="Advanced Dental Technology"
                         class="treatments_fourth_section_img">
 

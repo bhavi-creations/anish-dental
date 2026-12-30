@@ -33,7 +33,7 @@ include 'header.php';
 
      <!-- Background Image Overlay with Soft Gradient -->
      <div class="blog-banner-bg">
-         <img src="./assets/img/appointment-page.png" alt="Dental Health Insights Banner">
+         <img fetchpriority="high" src="./assets/img/appointment-page.webp" alt="Dental Health Insights Banner">
      </div>
 
      <!-- Main Content -->

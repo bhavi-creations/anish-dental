@@ -179,8 +179,8 @@ include 'header.php';?>
 
 
                         <!-- Main Dental Implant Image -->
-                        <img
-                            src="./assets/img/Aligners-bg.png"
+                        <img fetchpriority="high"
+                            src="./assets/img/Aligners-bg.webp"
                             alt="Clear Aligners"
                             class="rootcanal_first_section_img"
                         >
@@ -599,8 +599,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_third_section_implant_circle"></div>
 
-                        <img
-                            src="./assets/img/icons/aligners-icon.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/icons/aligners-icon.webp"
                             alt="Clear Aligners"
                             class="rootcanal_third_section_implant_img"
                         >
@@ -684,8 +684,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/dental-examination.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/dental-examination.webp"
                                 alt="Consultation and Evaluation"
                             >
 
@@ -736,8 +736,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/dental-bridge-step-2.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/dental-bridge-step-2.webp"
                                 alt=""
                             >
 
@@ -788,8 +788,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/aligners-fitting.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/aligners-fitting.webp"
                                 alt="Healing and Osseointegration"
                             >
 
@@ -840,8 +840,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/aligners-icon.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/aligners-icon.webp"
                                 alt="Abutment Placement"
                             >
 
@@ -892,8 +892,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/icons/digital-imaging.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/icons/digital-imaging.webp"
                                 alt="Crown Placement"
                             >
 
@@ -943,8 +943,8 @@ include 'header.php';?>
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img
-                                src="./assets/img/smiling-teeth.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/smiling-teeth.webp"
                                 alt="Crown Placement"
                             >
 
@@ -1050,8 +1050,8 @@ include 'header.php';?>
                         <!-- BEFORE -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/aligners-before.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/aligners-before.webp"
                                 alt="Before Clear Aligners"
                             >
 
@@ -1073,8 +1073,8 @@ include 'header.php';?>
                         <!-- AFTER -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src=" ./assets/img/aligners-after.png"
+                            <img loading="lazy" decoding="async"
+                                src=" ./assets/img/aligners-after.webp"
                                 alt="After Clear Aligners"
                             >
 
@@ -1298,7 +1298,7 @@ include 'header.php';?>
 </section>
 
 <!-- <div class="icons_image-service d-none d-md-block ">
-        <img src="./assets/img/icons/aligners-icon.png" alt="" class="img-fluid">
+        <img src="./assets/img/icons/aligners-icon.webp" alt="" class="img-fluid">
 
     </div> -->
 

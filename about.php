@@ -148,8 +148,8 @@ include 'header.php';
 
                 <div class="image-container">
 
-                    <img
-                        src="./assets/img/g5.png"
+                    <img fetchpriority="high"
+                        src="./assets/img/g5.webp"
                         alt="Anish Dental Clinic"
                         class="img-fluid w-100"
                     >
@@ -638,7 +638,7 @@ include 'header.php';
                         <!-- Image Col -->
                         <div class="col-sm-5">
                             <div class="doctor-img-box">
-                                <img src="./assets/img/ai-doctor-img.png" alt="Dr. Anish Kumar Lagisetti" class="img-fluid">
+                                <img loading="lazy" decoding="async" src="./assets/img/ai-doctor-img.webp" alt="Dr. Anish Kumar Lagisetti" class="img-fluid">
                             </div>
                         </div>
                         <!-- Info Col -->
@@ -681,7 +681,7 @@ include 'header.php';
                         <!-- Image Col -->
                         <div class="col-sm-5">
                             <div class="doctor-img-box">
-                                <img src="./assets/img/ai-doctor.png" alt="Dr. Puja Devi Lagisetti" class="img-fluid">
+                                <img loading="lazy" decoding="async" src="./assets/img/ai-doctor.webp" alt="Dr. Puja Devi Lagisetti" class="img-fluid">
                             </div>
                         </div>
                         <!-- Info Col -->
@@ -796,8 +796,8 @@ include 'header.php';
                     <!-- Image -->
                     <div class="facility-img-box">
 
-                        <img
-                            src="./assets/img/index-page.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/index-page.webp"
                             alt="Advanced Treatment Rooms"
                             class="img-fluid"
                         >
@@ -848,8 +848,8 @@ include 'header.php';
 
                     <div class="facility-img-box">
 
-                        <img
-                            src="./assets/img/waiting-hall.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/waiting-hall.webp"
                             alt="Comfortable Waiting Area"
                             class="img-fluid"
                         >
@@ -898,8 +898,8 @@ include 'header.php';
 
                     <div class="facility-img-box">
 
-                        <img
-                            src="./assets/img/g8.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/g8.webp"
                             alt="Sterilization and Safety"
                             class="img-fluid"
                         >
@@ -948,8 +948,8 @@ include 'header.php';
 
                     <div class="facility-img-box">
 
-                        <img
-                            src="./assets/img/g4.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/g4.webp"
                             alt="Welcoming Environment"
                             class="img-fluid"
                         >

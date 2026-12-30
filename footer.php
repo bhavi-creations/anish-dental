@@ -8,7 +8,7 @@
                 <div class="anish_reusable_logo anish_reusable_logo_footer">
 
                         <img
-                            src="./assets/img/Anish Logo 1224 X 260@3x.png"
+                            src="./assets/img/Anish Logo 1224 X 260@3x.webp"
                             alt="Anish Dental"
                             class="anish_reusable_logo_source"
                         >

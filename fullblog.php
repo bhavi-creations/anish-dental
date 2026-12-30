@@ -207,11 +207,11 @@ include 'header.php';
 
             <div class="text-center mb-5">
                 <?php if (!empty($video)): ?>
-                    <video controls class="w-100 shadow" style="max-width:800px; border-radius:15px;">
+                    <video controls playsinline preload="none" class="w-100 shadow" style="max-width:800px; border-radius:15px;">
                         <source src="./admin/uploads/videos/<?= $video ?>" type="video/mp4">
                     </video>
                 <?php elseif (!empty($main_image)): ?>
-                    <img src="./admin/uploads/photos/<?= $main_image ?>" class="shadow" style="max-height:300px; width:300px; border-radius: 15px;">
+                    <img src="<?= blogImageUrl($main_image) ?>" alt="<?= htmlspecialchars($headline) ?>" fetchpriority="high" class="shadow" style="max-height:300px; width:300px; border-radius: 15px;">
                 <?php endif; ?>
             </div>
 
@@ -258,13 +258,13 @@ include 'header.php';
                     $latest_res = $conn->query($latest_sql);
                     if ($latest_res->num_rows > 0) {
                         while ($row = $latest_res->fetch_assoc()) {
-                            $sidebar_img = !empty($row['main_image']) ? "./admin/uploads/photos/{$row['main_image']}" : "default.png";
+                            $sidebar_img = blogImageUrl($row['main_image']);
                             $sidebar_title = strlen($row['title']) > 50 ? substr(strip_tags($row['title']), 0, 50) . '...' : strip_tags($row['title']);
                             $blog_url = "fullblog.php?slug=" . rawurlencode(blogSlug($row));
                             echo "
                             <div class='swiper-slide'>
                                 <div class='custom-card p-3 text-center'>
-                                    <img src='{$sidebar_img}' alt='Blog Image'>
+                                    <img loading='lazy' decoding='async' src='{$sidebar_img}' alt='Blog Image'>
                                     <a href='{$blog_url}' class='blog-card-text d-block'>{$sidebar_title}</a>
                                 </div>
                             </div>";

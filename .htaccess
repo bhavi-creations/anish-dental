@@ -9,3 +9,9 @@ ErrorDocument 404 /404.php
 <If "%{REQUEST_URI} =~ m#^/anish-dental/#">
     ErrorDocument 404 /anish-dental/404.php
 </If>
+
+<IfModule mod_headers.c>
+    <FilesMatch "(?i)\.(?:webp|avif|png|jpe?g|gif|svg|ico)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+</IfModule>

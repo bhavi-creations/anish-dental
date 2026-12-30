@@ -184,8 +184,8 @@ include 'header.php';
 
 
                         <!-- Main Dental Implant Image -->
-                        <img
-                            src="./assets/img/teeth-whitening-bg.png"
+                        <img fetchpriority="high"
+                            src="./assets/img/teeth-whitening-bg.webp"
                             alt="Teeth Whitening"
                             class="rootcanal_first_section_img">
 
@@ -572,8 +572,8 @@ include 'header.php';
 
                         <div class="rootcanal_third_section_implant_circle"></div>
 
-                        <img
-                            src="./assets/img/icons/smiling-teeth.png"
+                        <img loading="lazy" decoding="async"
+                            src="./assets/img/icons/smiling-teeth.webp"
                             alt="Teeth Whitening"
                             class="rootcanal_third_section_implant_img">
 
@@ -656,7 +656,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                              <img src="./assets/img/icons/dental-examination.png" alt="" style="width: 50px; height: 50px;">
+                              <img loading="lazy" decoding="async" src="./assets/img/icons/dental-examination.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -705,7 +705,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                             <img src="./assets/img/icons/cleaning-teeth-img.png" alt="" style="width: 50px; height: 50px;">
+                             <img loading="lazy" decoding="async" src="./assets/img/icons/cleaning-teeth-img.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -754,7 +754,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                             <img src="./assets/img/icons/protects-teeth-img.png" alt="" style="width: 50px; height: 50px;">
+                             <img loading="lazy" decoding="async" src="./assets/img/icons/protects-teeth-img.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -803,7 +803,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                          <img src="./assets/img/icons/Healthy-teeth.png" alt="" style="width: 50px; height: 50px;">
+                          <img loading="lazy" decoding="async" src="./assets/img/icons/Healthy-teeth.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -852,7 +852,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/icons/Natural-looking-smile1201.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/Natural-looking-smile1201.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -900,7 +900,7 @@ include 'header.php';
 
                         <div class="rootcanal_fourth_section_icon">
 
-                            <img src="./assets/img/smiling-teeth.png" alt="" style="width: 50px; height: 50px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/smiling-teeth.webp" alt="" style="width: 50px; height: 50px;">
 
                         </div>
 
@@ -1011,8 +1011,8 @@ include 'header.php';
                         <!-- BEFORE -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/Before-whitening.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/Before-whitening.webp"
                                 alt="Before Teeth Whitening">
 
                             <span class="rootcanal_fifth_section_ba_badge">
@@ -1033,8 +1033,8 @@ include 'header.php';
                         <!-- AFTER -->
                         <div class="rootcanal_fifth_section_ba_box">
 
-                            <img
-                                src="./assets/img/After-whitening.png"
+                            <img loading="lazy" decoding="async"
+                                src="./assets/img/After-whitening.webp"
                                 alt="After Teeth Whitening">
 
                             <span class="rootcanal_fifth_section_ba_badge">

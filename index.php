@@ -4,6 +4,7 @@ require_once __DIR__ . '/includes/page_content.php';
 $page_title = "Anish Dental | Dental Hospital in Kakinada";
 $page_description = "Dental hospital near RTC Complex, Kakinada. Root canal treatment, children's dentistry, aligners, implants and routine dental care. Call 73962 56474.";
 $page_url = "https://anishdental.in/";
+$preload_image = './assets/img/index-bg-image.webp';
 include 'header.php';
 ?>
 
@@ -418,13 +419,13 @@ include 'header.php';
                 </div>
 
                 <div class="stat-item">
-                    <img src="./assets/img/icons/dentalimplants_new.png" alt="" style="width: 50px; height: 50px;">
+                    <img loading="lazy" decoding="async" src="./assets/img/icons/dentalimplants_new.webp" alt="" style="width: 50px; height: 50px;">
                     <span class="stat-number">100+</span>
                     <span class="stat-text">IMPLANTS</span>
                 </div>
 
                 <div class="stat-item">
-                    <img src="./assets/img/icons/aligners-icon.png" alt="" style="width: 50px; height: 50px;">
+                    <img loading="lazy" decoding="async" src="./assets/img/icons/aligners-icon.webp" alt="" style="width: 50px; height: 50px;">
                     <span class="stat-number">500+</span>
                     <span class="stat-text">ALIGNERS</span>
                 </div>
@@ -443,13 +444,13 @@ include 'header.php';
                 </div>
 
                 <div class="stat-item">
-                    <img src="./assets/img/icons/dentalimplants_new.png" alt="" style="width: 50px; height: 50px;">
+                    <img loading="lazy" decoding="async" src="./assets/img/icons/dentalimplants_new.webp" alt="" style="width: 50px; height: 50px;">
                     <span class="stat-number">100+</span>
                     <span class="stat-text">IMPLANTS</span>
                 </div>
 
                 <div class="stat-item">
-                    <img src="./assets/img/icons/aligners-icon.png" alt="" style="width: 50px; height: 50px;">
+                    <img loading="lazy" decoding="async" src="./assets/img/icons/aligners-icon.webp" alt="" style="width: 50px; height: 50px;">
                     <span class="stat-number">500+</span>
                     <span class="stat-text">ALIGNERS</span>
                 </div>
@@ -490,7 +491,7 @@ include 'header.php';
             <div class="col-12 col-sm-6 col-lg-3">
                 <div class="card treatment-card h-100 border-0 shadow-sm rounded-4 p-3 text-center">
                     <div class="card-img-wrapper mb-3">
-                        <img src="./assets/img/Dental-implants-bg.png" class="card-img-top img-fluid rounded-3" alt="Root Canal">
+                        <img src="./assets/img/Dental-implants-bg.webp" class="card-img-top img-fluid rounded-3" alt="Root Canal">
                     </div>
                     <div class="card-body p-0 d-flex flex-column justify-content-between">
                         <div>
@@ -510,7 +511,7 @@ include 'header.php';
             <div class="col-12 col-sm-6 col-lg-3">
                 <div class="card treatment-card h-100 border-0 shadow-sm rounded-4 p-3 text-center">
                     <div class="card-img-wrapper mb-3">
-                        <img src="./assets/img/aligners.png" class="card-img-top img-fluid rounded-3" alt="Dental Braces">
+                        <img src="./assets/img/aligners.webp" class="card-img-top img-fluid rounded-3" alt="Dental Braces">
                     </div>
                     <div class="card-body p-0 d-flex flex-column justify-content-between">
                         <div>
@@ -530,7 +531,7 @@ include 'header.php';
             <div class="col-12 col-sm-6 col-lg-3">
                 <div class="card treatment-card h-100 border-0 shadow-sm rounded-4 p-3 text-center">
                     <div class="card-img-wrapper mb-3">
-                        <img src="./assets/img/Dental-Veneers-111.png" class="card-img-top img-fluid rounded-3" alt="Dental Implants">
+                        <img src="./assets/img/Dental-Veneers-111.webp" class="card-img-top img-fluid rounded-3" alt="Dental Implants">
                     </div>
                     <div class="card-body p-0 d-flex flex-column justify-content-between">
                         <div>
@@ -550,7 +551,7 @@ include 'header.php';
             <div class="col-12 col-sm-6 col-lg-3">
                 <div class="card treatment-card h-100 border-0 shadow-sm rounded-4 p-3 text-center">
                     <div class="card-img-wrapper mb-3">
-                        <img src="./assets/img/root-canal.png" class="card-img-top img-fluid rounded-3" alt="Tooth Crowns & Bridges">
+                        <img src="./assets/img/root-canal.webp" class="card-img-top img-fluid rounded-3" alt="Tooth Crowns & Bridges">
                     </div>
                     <div class="card-body p-0 d-flex flex-column justify-content-between">
                         <div>
@@ -614,12 +615,12 @@ include 'header.php';
                 <div class="card treatment-card h-100 p-3 text-center">
                     <a href="dental-implants-treatment-in-kakinada.php" aria-label="Dental Implants" class="text-decoration-none">
                         <div class="card-img-wrapper mb-0">
-                            <img src="./assets/img/Dental-implants-bg.png" class="card-img-top img-fluid" alt="Dental Implants">
+                            <img loading="lazy" decoding="async" src="./assets/img/Dental-implants-bg.webp" class="card-img-top img-fluid" alt="Dental Implants">
                         </div>
 
                         <!-- Floating Icon Badge -->
                         <div class="card-icon-badge">
-                            <img src="./assets/img/icons/dental_implants1.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/dental_implants1.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
                         </div>
 
                         <div class="card-body p-0 d-flex flex-column justify-content-between mt-5">
@@ -644,12 +645,12 @@ include 'header.php';
                 <div class="card treatment-card h-100 p-3 text-center">
                     <a href="clear-aligners-treatment-in-kakinada.php" aria-label="Clear Aligners" class="text-decoration-none">
                         <div class="card-img-wrapper mb-0">
-                            <img src="./assets/img/aligners.png" class="card-img-top img-fluid" alt="Aligners">
+                            <img loading="lazy" decoding="async" src="./assets/img/aligners.webp" class="card-img-top img-fluid" alt="Aligners">
                         </div>
 
                         <!-- Floating Icon Badge -->
                         <div class="card-icon-badge">
-                            <img src="./assets/img/icons/aligners-icon.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/aligners-icon.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
 
                         </div>
 
@@ -676,12 +677,12 @@ include 'header.php';
 
                     <a href="dental-veneers-treatment-in-kakinada.php" aria-label="Dental Veneers" class="text-decoration-none">
                         <div class="card-img-wrapper mb-0">
-                            <img src="./assets/img/Dental-Veneers-111.png" class="card-img-top img-fluid" alt="Dental Veneers">
+                            <img loading="lazy" decoding="async" src="./assets/img/Dental-Veneers-111.webp" class="card-img-top img-fluid" alt="Dental Veneers">
                         </div>
 
                         <!-- Floating Icon Badge -->
                         <div class="card-icon-badge">
-                            <img src="./assets/img/icons/dental-veneer.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/dental-veneer.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
                         </div>
 
                         <div class="card-body p-0 d-flex flex-column justify-content-between mt-5">
@@ -707,12 +708,12 @@ include 'header.php';
 
                     <a href="root-canal-treatment-in-kakinada.php" aria-label="Root Canal Treatment" class="text-decoration-none">
                         <div class="card-img-wrapper mb-0">
-                            <img src="./assets/img/root-canal.png" class="card-img-top img-fluid" alt="Root Canal Treatment">
+                            <img loading="lazy" decoding="async" src="./assets/img/root-canal.webp" class="card-img-top img-fluid" alt="Root Canal Treatment">
                         </div>
 
                         <!-- Floating Icon Badge -->
                         <div class="card-icon-badge">
-                            <img src="./assets/img/icons/root-canal.png" class="img-fluid" alt="" style="width: 40px; height: 40px;">
+                            <img loading="lazy" decoding="async" src="./assets/img/icons/root-canal.webp" class="img-fluid" alt="" style="width: 40px; height: 40px;">
                             <!-- <i class="fa-solid fa-tooth"></i> -->
                         </div>
 
@@ -792,7 +793,7 @@ include 'header.php';
                        
                         <div class="col-sm-5">
                             <div class="doctor-img-box">
-                                <img src="./assets/img/ai-doctor-img.png" alt="Dr. Anish Kumar Lagisetti" class="img-fluid">
+                                <img src="./assets/img/ai-doctor-img.webp" alt="Dr. Anish Kumar Lagisetti" class="img-fluid">
                             </div>
                         </div>
                         
@@ -835,7 +836,7 @@ include 'header.php';
                        
                         <div class="col-sm-5">
                             <div class="doctor-img-box">
-                                <img src="./assets/img/ai-doctor.png" alt="Dr. Puja Devi Lagisetti" class="img-fluid">
+                                <img src="./assets/img/ai-doctor.webp" alt="Dr. Puja Devi Lagisetti" class="img-fluid">
                             </div>
                         </div>
                        
@@ -919,7 +920,7 @@ include 'header.php';
                         <!-- Image Box -->
                         <div class="col-sm-5">
                             <div class="doctor-img-box">
-                                <img src="./assets/img/ai-doctor-img.png" alt="Dr. Anish Kumar Lagisetti" class="img-fluid">
+                                <img loading="lazy" decoding="async" src="./assets/img/ai-doctor-img.webp" alt="Dr. Anish Kumar Lagisetti" class="img-fluid">
                             </div>
                         </div>
 
@@ -969,7 +970,7 @@ include 'header.php';
                         <!-- Image Box -->
                         <div class="col-sm-5">
                             <div class="doctor-img-box">
-                                <img src="./assets/img/ai-doctor.png" alt="Dr. Puja Devi Lagisetti" class="img-fluid">
+                                <img loading="lazy" decoding="async" src="./assets/img/ai-doctor.webp" alt="Dr. Puja Devi Lagisetti" class="img-fluid">
                             </div>
                         </div>
 
@@ -1079,7 +1080,7 @@ include 'header.php';
                     
                     <div class="row mb-3 g-3">
                         <div class="col-12">
-                            <img src="./assets/img/12121212.png" alt="Dental Treatment Room" class="index_fourth_section_img_top">
+                            <img src="./assets/img/12121212.webp" alt="Dental Treatment Room" class="index_fourth_section_img_top">
                         </div>
                     </div>
 
@@ -1223,7 +1224,7 @@ include 'header.php';
                     <div class="row mb-4">
                         <div class="col-12">
                             <div class="main-hospital-img-box">
-                                <img src="./assets/img/12121212.png" alt="Anish Dental Hospital Exterior" class="img-fluid w-100">
+                                <img loading="lazy" decoding="async" src="./assets/img/12121212.webp" alt="Anish Dental Hospital Exterior" class="img-fluid w-100">
                             </div>
                         </div>
                     </div>
